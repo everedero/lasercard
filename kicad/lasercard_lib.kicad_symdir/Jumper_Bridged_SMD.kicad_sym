@@ -35,7 +35,7 @@
 				)
 			)
 		)
-		(property "Footprint" "eve_lib:Jumper_Bridged_SMD"
+		(property "Footprint" "lasercard:Jumper_Bridged_SMD"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

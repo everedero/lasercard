@@ -1,5 +1,4 @@
 (fp_lib_table
   (version 7)
-  (lib (name "eve_lib")(type "KiCad")(uri "${KIPRJMOD}/../kicad_review/eve_lib/eve_lib.pretty")(options "")(descr "Eve's custom footprints"))
   (lib (name "lasercard")(type "KiCad")(uri "${KIPRJMOD}/lasercard.pretty")(options "")(descr "Project footprints"))
 )

@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "eve_lib:TestPoint_Plated_Hole_Short_Ground_Probe"
+		(property "Footprint" "lasercard:TestPoint_Plated_Hole_Short_Ground_Probe"
 			(at -0.635 0.635 90)
 			(show_name no)
 			(do_not_autoplace no)
