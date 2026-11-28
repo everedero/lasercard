@@ -13,13 +13,14 @@ The original laser manufacturer provides off-the-shelf interfaces solutions, suc
 Hackish, but the real connector is really expensive.
 * We use an STM32 for its 12-bit ADC and USB, which will probably be CDC-ACM. ADC have DMA
 peripherals and allow to reach audio rates (48kHz) since this will measure speaker membrane
-displacements.
+displacements and could be use to retransfer audio.
 * We mostly use the laser analog behaviour. Switching output 1 and 2 are cabled to GPIOs.
 * We try to design a full duplex differential RS422
 communication too, but it’s more like an experimental feature.
 * Everything is powered from one 12V power jack. It is compatible with 24V too.
 * Default behaviour is 0-20mA for the analog line. We try to make it survive in case the user
 switches to 0-10V while current mode is selected. We also provide a 0-10V option.
+* There is a SYNC option to make sure the ADC samples at the right moment. It has max 2.5kHz.
 
 Manufacturing
 * Probably JLCPCB, PCBa (with assembly), 4 layers
@@ -77,5 +78,4 @@ JLCPCB, 64x64mm, 4 layers, 5 boards
 ## To be done
 * No laser post references found to match the ODU 0.6mm contacts. Hack with some wire?
 * No poka-yoke, how to indicate pin 1?
-* Plan to use the TRIG option
 * Plan for audio sync with an audio input / output?
