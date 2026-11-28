@@ -3180,7 +3180,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "lasercard:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 40.64 60.96 0)
 			(effects
 				(font
@@ -4327,7 +4327,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "lasercard:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 40.64 129.54 0)
 			(effects
 				(font

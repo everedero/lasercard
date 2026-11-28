@@ -5875,7 +5875,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "lasercard:SW_Push_1P1T_XKB_TS-1187A"
 			(at 45.72 109.22 90)
 			(effects
 				(font
@@ -6207,7 +6207,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "lasercard:SW_Push_1P1T_XKB_TS-1187A"
 			(at 45.72 134.62 90)
 			(effects
 				(font
