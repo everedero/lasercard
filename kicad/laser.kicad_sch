@@ -1102,6 +1102,367 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Interface_UART:MAX3490xSA"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MAX3490xSA"
+				(at 0.762 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX3483-MAX3491.pdf"
+				(at -6.096 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Full duplex RS-485/RS-422, 10Mbps, slew-rate limited, no low-power shutdown, no with receiver/driver enable, 32 receiver drive capability, SOIC-8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "transceiver"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MAX3490xSA_0_1"
+				(rectangle
+					(start -7.62 12.7)
+					(end 7.62 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 5.08) (xy -4.064 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -5.08) (xy -4.064 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -5.08) (xy -1.778 -1.27) (xy 3.302 -4.826) (xy -1.778 -8.89) (xy -1.778 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -7.62) (xy 5.334 -7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.016 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -2.54) (xy 5.334 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 7.62) (xy 5.334 7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.318 2.54) (xy 5.334 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MAX3490xSA_1_1"
+				(polyline
+					(pts
+						(xy 3.302 4.826) (xy 3.302 8.636) (xy -1.778 5.08) (xy 3.302 1.016) (xy 3.302 4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "RO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "DI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 -7.62 180)
+					(length 2.54)
+					(name "Y"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "Z"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 7.62 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Jumper:Jumper_2_Open"
 			(pin_numbers
 				(hide yes)
@@ -2863,6 +3224,17 @@
 		)
 		(uuid "5eab1657-a4c7-5563-b5fa-e68f3bcbf3a0")
 	)
+	(text "Sensor Tx+/- (pins 1/2) go to the receiver A/B, terminated by 120R.\nDriver Y/Z go to sensor Rx+/- (pins 12/11). The 120R is not fitted:\nthe sensor terminates its own receiver.\nClose both jumpers to connect USART2. Open, they free PA2/PA3."
+		(exclude_from_sim no)
+		(at 191.77 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ae01d316-cf11-454d-b265-079a20c8253d")
+	)
 	(text "Laser on when pin 9 is pulled to GND (< 0.2 V, 0.5 mA).\nLASER_ON high = laser on. 100k keeps the laser off\nwhile the MCU is in reset. Fit JP to force the laser on."
 		(exclude_from_sim no)
 		(at 144.78 116.84 0)
@@ -3023,6 +3395,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 43.18) (xy 247.65 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dbe08ad-2800-4670-9f63-dfa98253ed2d")
+	)
+	(wire
+		(pts
 			(xy 63.5 139.7) (xy 63.5 142.24)
 		)
 		(stroke
@@ -3043,6 +3425,26 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 53.34) (xy 247.65 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "378d5514-ee0d-4cf9-a7b2-039e7dcff3b3")
+	)
+	(wire
+		(pts
+			(xy 247.65 45.72) (xy 267.97 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "434dd537-55c4-4953-b688-ca219fc7df4a")
+	)
+	(wire
+		(pts
 			(xy 165.1 83.82) (xy 190.5 83.82)
 		)
 		(stroke
@@ -3060,6 +3462,16 @@
 			(type default)
 		)
 		(uuid "5364c591-a834-51d0-a8da-197fb0dbee47")
+	)
+	(wire
+		(pts
+			(xy 240.03 38.1) (xy 267.97 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55cc0c13-f9f1-477f-84ef-2fb5446d8ff1")
 	)
 	(wire
 		(pts
@@ -3123,6 +3535,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 48.26) (xy 267.97 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d9d5f45-0e3d-4684-9c03-2c7d0995c847")
+	)
+	(wire
+		(pts
 			(xy 105.41 66.04) (xy 111.76 66.04)
 		)
 		(stroke
@@ -3170,6 +3592,16 @@
 			(type default)
 		)
 		(uuid "77aeaa14-ae3d-5b18-9275-eb7eeab1ca2c")
+	)
+	(wire
+		(pts
+			(xy 201.93 40.64) (xy 194.31 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7db84c67-38ca-4f05-97d5-e1af2eb2465b")
 	)
 	(wire
 		(pts
@@ -3243,6 +3675,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 50.8) (xy 194.31 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adf8802c-0703-4e5c-9930-323b5e6ad2ad")
+	)
+	(wire
+		(pts
 			(xy 76.2 99.06) (xy 86.36 99.06)
 		)
 		(stroke
@@ -3250,6 +3692,16 @@
 			(type default)
 		)
 		(uuid "af38aaf1-2942-415f-8bc4-b4b65953d238")
+	)
+	(wire
+		(pts
+			(xy 229.87 30.48) (xy 229.87 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4c0f691-075d-4cee-9048-9f9548d2e074")
 	)
 	(wire
 		(pts
@@ -3293,6 +3745,46 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 40.64) (xy 212.09 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c69c11f2-7612-4a0d-97cb-44f85173ce1e")
+	)
+	(wire
+		(pts
+			(xy 247.65 43.18) (xy 247.65 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c87d5010-f82b-4e58-9eb9-7459d8c73740")
+	)
+	(wire
+		(pts
+			(xy 219.71 50.8) (xy 212.09 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb7fb4d1-42fb-42e0-bc82-affb7545a8bf")
+	)
+	(wire
+		(pts
+			(xy 214.63 20.32) (xy 214.63 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce9d6db2-b2a1-4342-b8bb-b258f9324da0")
+	)
+	(wire
+		(pts
 			(xy 76.2 91.44) (xy 88.9 91.44)
 		)
 		(stroke
@@ -3333,6 +3825,16 @@
 	)
 	(wire
 		(pts
+			(xy 229.87 20.32) (xy 214.63 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df08c32b-c3fb-47ad-9fa1-6c476433a52b")
+	)
+	(wire
+		(pts
 			(xy 88.9 139.7) (xy 99.06 139.7)
 		)
 		(stroke
@@ -3360,6 +3862,16 @@
 			(type default)
 		)
 		(uuid "ecc9fec4-db45-5cf2-8473-0c884bd7bce6")
+	)
+	(wire
+		(pts
+			(xy 247.65 55.88) (xy 267.97 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef77b203-ce22-47de-a350-651a5ac98353")
 	)
 	(wire
 		(pts
@@ -3391,6 +3903,26 @@
 		)
 		(uuid "fa6af1d8-6381-599a-a951-17cb07e06593")
 	)
+	(wire
+		(pts
+			(xy 240.03 53.34) (xy 247.65 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe2b8292-01c0-4449-a1f1-09da77a95056")
+	)
+	(label "LASER_TX_N"
+		(at 38.1 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "04390bd7-a8b6-41f1-ba5b-9bc5a76ec4fc")
+	)
 	(label "LASER_ONOFF"
 		(at 38.1 101.6 0)
 		(effects
@@ -3400,6 +3932,36 @@
 			(justify left bottom)
 		)
 		(uuid "0eca9136-b3cb-58d4-b64a-571ddfca1bfd")
+	)
+	(label "LASER_TX_P"
+		(at 267.97 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c10c45a-f715-4931-8771-e4c4023d2e6b")
+	)
+	(label "LASER_TX_P"
+		(at 38.1 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c4a6d6a-8063-4d7f-892f-bd9ea3ba9dba")
+	)
+	(label "LASER_RX_N"
+		(at 267.97 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46b9e761-5c9f-4d97-822d-0afc81f004f7")
 	)
 	(label "LASER_SO2"
 		(at 38.1 96.52 0)
@@ -3420,6 +3982,16 @@
 			(justify right bottom)
 		)
 		(uuid "765c4ab0-79b2-4abf-a844-6a29faa53a06")
+	)
+	(label "LASER_RX_N"
+		(at 38.1 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d3f7145-635b-4e9c-886d-677c4e384317")
 	)
 	(label "LASER_AOUT"
 		(at 25.4 160.02 180)
@@ -3471,6 +4043,16 @@
 		)
 		(uuid "97d1d430-8551-40d9-a026-e9e76b9f73a3")
 	)
+	(label "LASER_TX_N"
+		(at 267.97 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b1d06273-cad6-4060-bf78-0a64a1260a66")
+	)
 	(label "LASER_SO1"
 		(at 38.1 99.06 0)
 		(effects
@@ -3490,6 +4072,16 @@
 			(justify left bottom)
 		)
 		(uuid "cbea0a49-60cc-4ed6-b2be-faa9ab70ccd8")
+	)
+	(label "LASER_RX_P"
+		(at 38.1 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d278efc3-0ad0-4f78-a133-6a2d49214fb4")
 	)
 	(label "LASER_SO1"
 		(at 71.12 45.72 180)
@@ -3511,27 +4103,37 @@
 		)
 		(uuid "f1f0e09b-0ef6-5ca9-9ac1-9e17ce3596fb")
 	)
-	(hierarchical_label "LASER_TX_P"
-		(shape bidirectional)
-		(at 38.1 81.28 0)
+	(label "LASER_RX_P"
+		(at 267.97 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "0bc78411-5f0f-5c79-b60e-2b2486a9ea38")
+		(uuid "fcbc8f13-1e0f-4c5f-a3b6-94d32eb0944a")
 	)
-	(hierarchical_label "LASER_TX_N"
-		(shape bidirectional)
-		(at 38.1 83.82 0)
+	(hierarchical_label "UART2_RX"
+		(shape output)
+		(at 194.31 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "576af7e4-82a8-5b31-8f71-1c04316ff54b")
+		(uuid "066ae3ee-8862-4a3c-8875-3a8309de276d")
+	)
+	(hierarchical_label "UART2_TX"
+		(shape input)
+		(at 194.31 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "638c259d-1181-4c14-bbda-3a1a7382bd4e")
 	)
 	(hierarchical_label "LASER_ON"
 		(shape input)
@@ -3543,17 +4145,6 @@
 			(justify right)
 		)
 		(uuid "66f6ff18-c3b1-5f67-86d1-f41ed2dc939d")
-	)
-	(hierarchical_label "LASER_RX_P"
-		(shape bidirectional)
-		(at 38.1 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "87844805-7a0a-5a7e-b15e-2a07075ef4a2")
 	)
 	(hierarchical_label "LASER_MEAS"
 		(shape output)
@@ -3587,17 +4178,6 @@
 			(justify left)
 		)
 		(uuid "d2e783c9-77f4-5f5b-8638-e3b43ed71e7b")
-	)
-	(hierarchical_label "LASER_RX_N"
-		(shape bidirectional)
-		(at 38.1 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d9b9067b-8912-5b0d-952b-26584defc710")
 	)
 	(hierarchical_label "LASER_SO1_ERR"
 		(shape output)
@@ -4062,6 +4642,120 @@
 			(project "lasercard"
 				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
 					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 252.73 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a1a42e8-21b7-487f-8b92-67fb624e49dc")
+		(property "Reference" "R24"
+			(at 255.27 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "120R"
+			(at 255.27 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 252.73 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 252.73 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 252.73 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1200T5E"
+			(at 252.73 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22787"
+			(at 252.73 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cdaa3890-688c-4dd2-8a19-1856eb0fcaaf")
+		)
+		(pin "2"
+			(uuid "c74c25a7-dce3-492d-bfe9-34be4bae8360")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -4914,6 +5608,85 @@
 			(project "lasercard"
 				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
 					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 207.01 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f9f83d2-548f-4170-b8b7-6e682a8667f0")
+		(property "Reference" "JP7"
+			(at 207.01 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPEN"
+			(at 207.01 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 207.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 207.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17f52933-880a-4a7a-bccf-fe105af404c2")
+		)
+		(pin "2"
+			(uuid "5d3be80b-20ba-4c12-aaf8-ba1e934398ce")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
+					(reference "JP7")
 					(unit 1)
 				)
 			)
@@ -5868,6 +6641,197 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 214.63 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8bec4d58-13e7-425b-a4fb-7cfe477c44dc")
+		(property "Reference" "C18"
+			(at 217.17 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 217.17 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8318ad3-22cb-4b3f-910b-29a1151ee3ef")
+		)
+		(pin "2"
+			(uuid "42717d47-de8d-4785-83e6-f7178ee898f9")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 214.63 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c61b34d-e736-4584-91c7-e10e7701189c")
+		(property "Reference" "#PWR078"
+			(at 214.63 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 214.63 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 214.63 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a3af2ec-2d19-4d63-bdbe-cfa40e9a82d9")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
+					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x14")
 		(at 25.4 96.52 0)
 		(mirror y)
@@ -6122,6 +7086,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 207.01 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "99cfa19d-d632-41f8-a71a-c717f98b7878")
+		(property "Reference" "JP6"
+			(at 207.01 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPEN"
+			(at 207.01 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 207.01 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 207.01 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c9057ee-5915-4dee-a20a-c520c8817066")
+		)
+		(pin "2"
+			(uuid "b8b530d6-4936-4447-97c8-9d967f845e31")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
+					(reference "JP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 162.56 102.87 0)
 		(unit 1)
@@ -6230,6 +7273,120 @@
 			(project "lasercard"
 				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
 					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 252.73 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "9d0f0d48-3bf0-4aed-9dc8-05424867113c")
+		(property "Reference" "R25"
+			(at 255.27 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "120R"
+			(at 255.27 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 252.73 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 252.73 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 252.73 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1200T5E"
+			(at 252.73 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22787"
+			(at 252.73 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf984b47-b62a-40f6-bd7e-51ad6d6d8587")
+		)
+		(pin "2"
+			(uuid "d796fd77-c41a-45cf-ac57-509e63ea677f")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -6704,6 +7861,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 229.87 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b918473e-9913-4d20-bd59-7e0d4e4e360c")
+		(property "Reference" "#PWR079"
+			(at 229.87 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 229.87 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 229.87 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8eee2747-e583-443d-98be-9b823902042a")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "lasercard_lib:TestPoint_2Pole_ShortGround")
 		(at 142.24 160.02 0)
 		(unit 1)
@@ -6970,6 +8204,138 @@
 			(project "lasercard"
 				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
 					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Interface_UART:MAX3490xSA")
+		(at 229.87 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca039fa9-d160-4b83-9aa1-d97405b0c74c")
+		(property "Reference" "U6"
+			(at 234.95 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MAX3490EESA+"
+			(at 234.95 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 229.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX3483-MAX3491.pdf"
+			(at 229.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Full duplex RS-485/RS-422, 10Mbps, slew-rate limited, no low-power shutdown, no with receiver/driver enable, 32 receiver drive capability, SOIC-8"
+			(at 229.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 229.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MAX3490EESA+T"
+			(at 229.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23404"
+			(at 229.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8eed693-df30-477a-a8d1-0915238ef51c")
+		)
+		(pin "2"
+			(uuid "d4d4ac3a-7443-45d9-831e-64dd26106c22")
+		)
+		(pin "3"
+			(uuid "e1f835cc-ca19-4618-b075-f69da75ea41e")
+		)
+		(pin "4"
+			(uuid "dff8792b-9b25-43c2-888b-319bc1c8d2c9")
+		)
+		(pin "5"
+			(uuid "d8e13739-f207-49c8-80c9-7706e0cf2ee8")
+		)
+		(pin "6"
+			(uuid "98b5304f-13b2-4c9e-8f51-0a5cce2dcfb1")
+		)
+		(pin "7"
+			(uuid "2709c3ce-f5ff-47af-bad6-86b16f00fbdf")
+		)
+		(pin "8"
+			(uuid "1122e49b-e929-4e6c-a9e3-5a869dcc1bf8")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -7754,6 +9120,83 @@
 			(project "lasercard"
 				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
 					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 229.87 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f854b2ff-17f9-42cc-8e4b-b48b734760df")
+		(property "Reference" "#PWR077"
+			(at 229.87 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 229.87 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 229.87 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ec6aa50-7e97-44e2-8c8e-d4013cd5378a")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/9cb202ca-3818-563c-a2c0-23d9f12bb8b2"
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)

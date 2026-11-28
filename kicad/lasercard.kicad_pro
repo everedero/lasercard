@@ -697,7 +697,7 @@
         "uuid": "7f767803-7d1d-533d-b6c5-6a4041d20570"
       }
     ],
-    "used_designators": "#PWR87-89,J8,R27-30",
+    "used_designators": "#PWR77-79,#PWR87-89,C18,J8,JP6-7,R24-25,R27-30,U6",
     "variants": []
   },
   "sheets": [
@@ -720,10 +720,6 @@
     [
       "9cb202ca-3818-563c-a2c0-23d9f12bb8b2",
       "laser"
-    ],
-    [
-      "782e3e8a-87a4-59d0-bf21-10e89bbad067",
-      "rs422"
     ]
   ],
   "text_variables": {},

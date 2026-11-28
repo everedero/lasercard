@@ -274,16 +274,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 91.44) (xy 132.08 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "066116fc-aaf0-592b-b725-a6cb1cb54254")
-	)
-	(wire
-		(pts
 			(xy 127 55.88) (xy 132.08 55.88)
 		)
 		(stroke
@@ -304,23 +294,23 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 96.52) (xy 132.08 96.52)
+			(xy 76.2 91.44) (xy 190.5 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2f480074-926d-59d1-8a2b-06322e5645c2")
+		(uuid "35b4bc80-06ad-4ece-9dc7-b5d0c9aaa17f")
 	)
 	(wire
 		(pts
-			(xy 99.06 71.12) (xy 99.06 101.6)
+			(xy 76.2 86.36) (xy 185.42 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "33cb9327-c35c-5661-abaa-fe8ff4017183")
+		(uuid "38f55911-e312-4081-8b03-f47bd46433b5")
 	)
 	(wire
 		(pts
@@ -364,26 +354,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 55.88) (xy 106.68 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47bc2d60-1f15-53ea-98a4-8db0664801c3")
-	)
-	(wire
-		(pts
-			(xy 190.5 91.44) (xy 177.8 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55b0cfb1-6922-504a-8281-2f806f9a7c3e")
-	)
-	(wire
-		(pts
 			(xy 76.2 35.56) (xy 132.08 35.56)
 		)
 		(stroke
@@ -424,16 +394,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 86.36) (xy 132.08 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d02cccb-cbb9-59ed-ab03-0ca05f5416e6")
-	)
-	(wire
-		(pts
 			(xy 177.8 60.96) (xy 190.5 60.96)
 		)
 		(stroke
@@ -454,16 +414,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 86.36) (xy 177.8 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b293b41-0d56-54dc-a896-743eb9cd154b")
-	)
-	(wire
-		(pts
 			(xy 76.2 71.12) (xy 99.06 71.12)
 		)
 		(stroke
@@ -471,26 +421,6 @@
 			(type default)
 		)
 		(uuid "8d190d6e-dc16-5424-91cb-2a7f807e6ca2")
-	)
-	(wire
-		(pts
-			(xy 101.6 66.04) (xy 101.6 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91a6fb9b-14f5-52b6-a1aa-d4a913a84080")
-	)
-	(wire
-		(pts
-			(xy 99.06 101.6) (xy 132.08 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2837bb5-8ca2-56c9-a986-0c5e40732c94")
 	)
 	(wire
 		(pts
@@ -521,16 +451,6 @@
 			(type default)
 		)
 		(uuid "cee24cd9-f77c-4b12-9328-f8e686be1543")
-	)
-	(wire
-		(pts
-			(xy 104.14 60.96) (xy 104.14 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5e7c974-1d28-5319-a192-b09b6bf98697")
 	)
 	(wire
 		(pts
@@ -1501,114 +1421,8 @@
 		)
 	)
 	(sheet
-		(at 132.08 81.28)
-		(size 45.72 25.4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "782e3e8a-87a4-59d0-bf21-10e89bbad067")
-		(property "Sheetname" "rs422"
-			(at 132.08 80.5684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "rs422.kicad_sch"
-			(at 132.08 107.265 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "LASER_TX_P" bidirectional
-			(at 132.08 86.36 180)
-			(uuid "b4b4252d-50bd-5cd3-a559-5a33c89f2a98")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LASER_TX_N" bidirectional
-			(at 132.08 91.44 180)
-			(uuid "48b3a3cb-843d-5cdb-b3f6-7e1b67950da4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LASER_RX_P" bidirectional
-			(at 132.08 96.52 180)
-			(uuid "d378436c-dfd8-519e-8f46-2aae6955921c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LASER_RX_N" bidirectional
-			(at 132.08 101.6 180)
-			(uuid "8814d1de-4873-5d0d-a9fb-d0621201a6c4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "UART2_RX" output
-			(at 177.8 86.36 0)
-			(uuid "92e9a865-80ea-5862-8341-2f994380a9c4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "UART2_TX" input
-			(at 177.8 91.44 0)
-			(uuid "c3ac4f4b-547d-5a4a-ad56-4050fb5e0e0c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 30.48 30.48)
-		(size 45.72 50.8)
+		(size 45.72 63.5)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1634,7 +1448,7 @@
 			)
 		)
 		(property "Sheetfile" "laser.kicad_sch"
-			(at 30.48 81.8646 0)
+			(at 30.48 94.5646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1727,6 +1541,26 @@
 		(pin "LASER_RX_N" bidirectional
 			(at 76.2 71.12 0)
 			(uuid "375c18a9-cd77-5e1e-a8b1-cc4f35a23082")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART2_TX" input
+			(at 76.2 91.44 0)
+			(uuid "4f93e655-7b44-46d9-b645-8d77f01dd113")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART2_RX" output
+			(at 76.2 86.36 0)
+			(uuid "c94620d8-213f-415e-8321-046273d18719")
 			(effects
 				(font
 					(size 1.27 1.27)
