@@ -217,12 +217,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -256,76 +251,20 @@
 			(embedded_fonts no)
 		)
 	)
-	(wire
-		(pts
-			(xy 76.2 35.56)
-			(xy 132.08 35.56)
+	(text "lasercard rev A: USB interface for the Micro-Epsilon optoNCDT 1700.\nManufacturing: JLCPCB PCBA, 4 layers.\n\nPower nets:\n  +12V    11-24 V, < 300 mA  (barrel jack, laser pin 5)\n  +3V3    3.3 V, < 150 mA      (AP63203 buck)\n  +3V3ANA 3.3 V, < 5 mA        (ferrite from +3V3, VDDA and ADC clamp)\n  VBUS / VBUS_DBG  5 V from the USB hosts, not used as board supply\n\nAnalog input jumpers:\n  0-20 mA (default): JP1+JP2 closed (cut to open), JP3+JP4 open\n  0-10 V:            cut JP1+JP2, solder JP3+JP4\nRS422: solder JP on the RS422 sheet to connect USART2.\nFlashing: SWD (J SWD), or hold BOOT0 + reset, then USART1 via debug USB\n          (CP2102N) or USB DFU on the main USB-C."
+		(exclude_from_sim no)
+		(at 88.9 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
 		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5aafaf93-165a-5c24-a0bb-6fa13981afd9")
+		(uuid "70dcdaab-8d60-5b9a-959c-dc779968809e")
 	)
 	(wire
 		(pts
-			(xy 76.2 40.64)
-			(xy 132.08 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3c58ccf-13ab-596a-b6f2-4d31b60e35ef")
-	)
-	(wire
-		(pts
-			(xy 76.2 45.72)
-			(xy 132.08 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47b9dff9-e6ad-59ab-a793-4221bd03a182")
-	)
-	(wire
-		(pts
-			(xy 76.2 50.8)
-			(xy 132.08 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ef35f07-e0b8-59fd-b1e1-84424fc5a3b7")
-	)
-	(wire
-		(pts
-			(xy 177.8 35.56)
-			(xy 220.98 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17e8653d-f54d-58fd-bfa4-91940a716ae2")
-	)
-	(wire
-		(pts
-			(xy 177.8 40.64)
-			(xy 220.98 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2a34143-b156-5cc1-9744-e2dd4e9bd3d9")
-	)
-	(wire
-		(pts
-			(xy 177.8 45.72)
-			(xy 220.98 45.72)
+			(xy 177.8 45.72) (xy 220.98 45.72)
 		)
 		(stroke
 			(width 0)
@@ -335,85 +274,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 50.8)
-			(xy 220.98 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ee882e7-0f04-534b-8a2c-0a1a134577ad")
-	)
-	(wire
-		(pts
-			(xy 177.8 55.88)
-			(xy 220.98 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be72f09a-1e64-50f4-88be-fb0f45f822b0")
-	)
-	(wire
-		(pts
-			(xy 76.2 55.88)
-			(xy 106.68 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c9c7450-25c2-533b-b5f0-271ed602b01a")
-	)
-	(wire
-		(pts
-			(xy 106.68 55.88)
-			(xy 106.68 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47bc2d60-1f15-53ea-98a4-8db0664801c3")
-	)
-	(wire
-		(pts
-			(xy 106.68 86.36)
-			(xy 132.08 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d02cccb-cbb9-59ed-ab03-0ca05f5416e6")
-	)
-	(wire
-		(pts
-			(xy 76.2 60.96)
-			(xy 104.14 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a63f2ed-bccd-58fd-9ef0-fd9070050458")
-	)
-	(wire
-		(pts
-			(xy 104.14 60.96)
-			(xy 104.14 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5e7c974-1d28-5319-a192-b09b6bf98697")
-	)
-	(wire
-		(pts
-			(xy 104.14 91.44)
-			(xy 132.08 91.44)
+			(xy 104.14 91.44) (xy 132.08 91.44)
 		)
 		(stroke
 			(width 0)
@@ -423,30 +284,27 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 66.04)
-			(xy 101.6 66.04)
+			(xy 127 55.88) (xy 132.08 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7773febd-eac7-52ca-8560-fc003d9bc678")
+		(uuid "0d90fbb5-a3f3-4444-9f68-1efa501d4bc5")
 	)
 	(wire
 		(pts
-			(xy 101.6 66.04)
-			(xy 101.6 96.52)
+			(xy 177.8 35.56) (xy 220.98 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "91a6fb9b-14f5-52b6-a1aa-d4a913a84080")
+		(uuid "17e8653d-f54d-58fd-bfa4-91940a716ae2")
 	)
 	(wire
 		(pts
-			(xy 101.6 96.52)
-			(xy 132.08 96.52)
+			(xy 101.6 96.52) (xy 132.08 96.52)
 		)
 		(stroke
 			(width 0)
@@ -456,19 +314,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 71.12)
-			(xy 99.06 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d190d6e-dc16-5424-91cb-2a7f807e6ca2")
-	)
-	(wire
-		(pts
-			(xy 99.06 71.12)
-			(xy 99.06 101.6)
+			(xy 99.06 71.12) (xy 99.06 101.6)
 		)
 		(stroke
 			(width 0)
@@ -478,19 +324,17 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 101.6)
-			(xy 132.08 101.6)
+			(xy 76.2 60.96) (xy 104.14 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b2837bb5-8ca2-56c9-a986-0c5e40732c94")
+		(uuid "3a63f2ed-bccd-58fd-9ef0-fd9070050458")
 	)
 	(wire
 		(pts
-			(xy 177.8 66.04)
-			(xy 185.42 66.04)
+			(xy 177.8 66.04) (xy 185.42 66.04)
 		)
 		(stroke
 			(width 0)
@@ -500,8 +344,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 66.04)
-			(xy 185.42 86.36)
+			(xy 185.42 66.04) (xy 185.42 86.36)
 		)
 		(stroke
 			(width 0)
@@ -511,19 +354,87 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 86.36)
-			(xy 177.8 86.36)
+			(xy 76.2 45.72) (xy 132.08 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8b293b41-0d56-54dc-a896-743eb9cd154b")
+		(uuid "47b9dff9-e6ad-59ab-a793-4221bd03a182")
 	)
 	(wire
 		(pts
-			(xy 177.8 60.96)
-			(xy 190.5 60.96)
+			(xy 106.68 55.88) (xy 106.68 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47bc2d60-1f15-53ea-98a4-8db0664801c3")
+	)
+	(wire
+		(pts
+			(xy 190.5 91.44) (xy 177.8 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55b0cfb1-6922-504a-8281-2f806f9a7c3e")
+	)
+	(wire
+		(pts
+			(xy 76.2 35.56) (xy 132.08 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aafaf93-165a-5c24-a0bb-6fa13981afd9")
+	)
+	(wire
+		(pts
+			(xy 76.2 55.88) (xy 106.68 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c9c7450-25c2-533b-b5f0-271ed602b01a")
+	)
+	(wire
+		(pts
+			(xy 177.8 50.8) (xy 220.98 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ee882e7-0f04-534b-8a2c-0a1a134577ad")
+	)
+	(wire
+		(pts
+			(xy 76.2 50.8) (xy 132.08 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ef35f07-e0b8-59fd-b1e1-84424fc5a3b7")
+	)
+	(wire
+		(pts
+			(xy 106.68 86.36) (xy 132.08 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d02cccb-cbb9-59ed-ab03-0ca05f5416e6")
+	)
+	(wire
+		(pts
+			(xy 177.8 60.96) (xy 190.5 60.96)
 		)
 		(stroke
 			(width 0)
@@ -533,8 +444,107 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 60.96)
-			(xy 190.5 91.44)
+			(xy 76.2 66.04) (xy 101.6 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7773febd-eac7-52ca-8560-fc003d9bc678")
+	)
+	(wire
+		(pts
+			(xy 185.42 86.36) (xy 177.8 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b293b41-0d56-54dc-a896-743eb9cd154b")
+	)
+	(wire
+		(pts
+			(xy 76.2 71.12) (xy 99.06 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d190d6e-dc16-5424-91cb-2a7f807e6ca2")
+	)
+	(wire
+		(pts
+			(xy 101.6 66.04) (xy 101.6 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91a6fb9b-14f5-52b6-a1aa-d4a913a84080")
+	)
+	(wire
+		(pts
+			(xy 99.06 101.6) (xy 132.08 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2837bb5-8ca2-56c9-a986-0c5e40732c94")
+	)
+	(wire
+		(pts
+			(xy 76.2 40.64) (xy 132.08 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3c58ccf-13ab-596a-b6f2-4d31b60e35ef")
+	)
+	(wire
+		(pts
+			(xy 177.8 55.88) (xy 220.98 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be72f09a-1e64-50f4-88be-fb0f45f822b0")
+	)
+	(wire
+		(pts
+			(xy 76.2 76.2) (xy 81.28 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cee24cd9-f77c-4b12-9328-f8e686be1543")
+	)
+	(wire
+		(pts
+			(xy 104.14 60.96) (xy 104.14 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5e7c974-1d28-5319-a192-b09b6bf98697")
+	)
+	(wire
+		(pts
+			(xy 177.8 40.64) (xy 220.98 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2a34143-b156-5cc1-9744-e2dd4e9bd3d9")
+	)
+	(wire
+		(pts
+			(xy 190.5 60.96) (xy 190.5 91.44)
 		)
 		(stroke
 			(width 0)
@@ -542,16 +552,645 @@
 		)
 		(uuid "f6cae9f1-a1ac-5887-ae72-cb03604a6fcc")
 	)
-	(wire
-		(pts
-			(xy 190.5 91.44)
-			(xy 177.8 91.44)
+	(label "LASER_SYNC"
+		(at 127 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "07ac24e8-f640-4834-be96-eefa3df1ec19")
+	)
+	(label "LASER_SYNC"
+		(at 81.28 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
-		(uuid "55b0cfb1-6922-504a-8281-2f806f9a7c3e")
+		(uuid "65df6603-a032-4df5-ac9c-e8e61ba80450")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 68.58 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "114ccf7f-72c0-5d5c-a2ab-4e62aee8f38f")
+		(property "Reference" "#PWR083"
+			(at 68.58 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 68.58 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 68.58 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11f22f78-e640-551a-8f36-d496c873cc75")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 30.48 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2777e54b-0525-55ea-8ef0-e1b1c1deba92")
+		(property "Reference" "H1"
+			(at 33.02 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 33.02 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 30.48 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 30.48 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6294bc5-ff33-5959-9659-aae3b49784bc")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 30.48 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4cebcc3b-49fe-5c83-a96d-0a6e18b2e0b9")
+		(property "Reference" "#PWR080"
+			(at 30.48 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 30.48 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04eaec8a-d704-52b3-aa24-fe2731f76780")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 43.18 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "876a22da-9bdc-5784-8af8-fbfd0632d75c")
+		(property "Reference" "H2"
+			(at 45.72 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 45.72 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 43.18 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 43.18 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b9bde7f-6f7c-5b21-b411-0321c1d82e6a")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 43.18 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94ada238-5bea-5931-808c-09d2c9dd942a")
+		(property "Reference" "#PWR081"
+			(at 43.18 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 43.18 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1055c63f-4a6b-5252-8c29-4889efdb060d")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 55.88 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d55b4ce9-3b50-5c10-a7f2-5c284e199bc3")
+		(property "Reference" "H3"
+			(at 58.42 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 58.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 55.88 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 55.88 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f22754a5-87c5-5ce1-81a8-fe9fc063d46e")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 55.88 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e1edb99a-b9b6-531b-afad-055fab9436a5")
+		(property "Reference" "#PWR082"
+			(at 55.88 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 55.88 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6947329-caa9-539f-9868-532be63e6f66")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 68.58 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f631ffe3-bdc1-55cc-959d-5608e9c80a00")
+		(property "Reference" "H4"
+			(at 71.12 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 71.12 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 68.58 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 68.58 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f940b330-4f9a-51f9-b760-cb295c3eecca")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet
 		(at 30.48 132.08)
@@ -571,6 +1210,8 @@
 		(uuid "02730867-38f9-5b4c-a908-2658fae51312")
 		(property "Sheetname" "power"
 			(at 30.48 131.368 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -580,6 +1221,8 @@
 		)
 		(property "Sheetfile" "power.kicad_sch"
 			(at 30.48 147.905 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -613,6 +1256,8 @@
 		(uuid "1230af51-b039-5a30-95f7-24262ff82066")
 		(property "Sheetname" "mcu"
 			(at 132.08 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -622,6 +1267,8 @@
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
 			(at 132.08 71.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -775,6 +1422,8 @@
 		(uuid "59ae2f70-5f99-54e1-b16d-efeb74e6b1e1")
 		(property "Sheetname" "usb"
 			(at 220.98 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -784,6 +1433,8 @@
 		)
 		(property "Sheetfile" "usb.kicad_sch"
 			(at 220.98 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -850,6 +1501,112 @@
 		)
 	)
 	(sheet
+		(at 132.08 81.28)
+		(size 45.72 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "782e3e8a-87a4-59d0-bf21-10e89bbad067")
+		(property "Sheetname" "rs422"
+			(at 132.08 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rs422.kicad_sch"
+			(at 132.08 107.265 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LASER_TX_P" bidirectional
+			(at 132.08 86.36 180)
+			(uuid "b4b4252d-50bd-5cd3-a559-5a33c89f2a98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LASER_TX_N" bidirectional
+			(at 132.08 91.44 180)
+			(uuid "48b3a3cb-843d-5cdb-b3f6-7e1b67950da4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LASER_RX_P" bidirectional
+			(at 132.08 96.52 180)
+			(uuid "d378436c-dfd8-519e-8f46-2aae6955921c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LASER_RX_N" bidirectional
+			(at 132.08 101.6 180)
+			(uuid "8814d1de-4873-5d0d-a9fb-d0621201a6c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART2_RX" output
+			(at 177.8 86.36 0)
+			(uuid "92e9a865-80ea-5862-8341-2f994380a9c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART2_TX" input
+			(at 177.8 91.44 0)
+			(uuid "c3ac4f4b-547d-5a4a-ad56-4050fb5e0e0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 30.48 30.48)
 		(size 45.72 50.8)
 		(exclude_from_sim no)
@@ -867,6 +1624,8 @@
 		(uuid "9cb202ca-3818-563c-a2c0-23d9f12bb8b2")
 		(property "Sheetname" "laser"
 			(at 30.48 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -876,6 +1635,8 @@
 		)
 		(property "Sheetfile" "laser.kicad_sch"
 			(at 30.48 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -981,689 +1742,10 @@
 			)
 		)
 	)
-	(sheet
-		(at 132.08 81.28)
-		(size 45.72 25.4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "782e3e8a-87a4-59d0-bf21-10e89bbad067")
-		(property "Sheetname" "rs422"
-			(at 132.08 80.5684 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "rs422.kicad_sch"
-			(at 132.08 107.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "LASER_TX_P" bidirectional
-			(at 132.08 86.36 180)
-			(uuid "b4b4252d-50bd-5cd3-a559-5a33c89f2a98")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LASER_TX_N" bidirectional
-			(at 132.08 91.44 180)
-			(uuid "48b3a3cb-843d-5cdb-b3f6-7e1b67950da4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LASER_RX_P" bidirectional
-			(at 132.08 96.52 180)
-			(uuid "d378436c-dfd8-519e-8f46-2aae6955921c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LASER_RX_N" bidirectional
-			(at 132.08 101.6 180)
-			(uuid "8814d1de-4873-5d0d-a9fb-d0621201a6c4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "UART2_RX" output
-			(at 177.8 86.36 0)
-			(uuid "92e9a865-80ea-5862-8341-2f994380a9c4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "UART2_TX" input
-			(at 177.8 91.44 0)
-			(uuid "c3ac4f4b-547d-5a4a-ad56-4050fb5e0e0c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(page "6")
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 30.48 172.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "2777e54b-0525-55ea-8ef0-e1b1c1deba92")
-		(property "Reference" "H1"
-			(at 33.02 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 33.02 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 30.48 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 30.48 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a6294bc5-ff33-5959-9659-aae3b49784bc")
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(reference "H1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 30.48 175.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "4cebcc3b-49fe-5c83-a96d-0a6e18b2e0b9")
-		(property "Reference" "#PWR080"
-			(at 30.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 30.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 30.48 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 30.48 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "04eaec8a-d704-52b3-aa24-fe2731f76780")
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(reference "#PWR080")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 43.18 172.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "876a22da-9bdc-5784-8af8-fbfd0632d75c")
-		(property "Reference" "H2"
-			(at 45.72 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 45.72 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 43.18 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 43.18 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6b9bde7f-6f7c-5b21-b411-0321c1d82e6a")
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(reference "H2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 43.18 175.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "94ada238-5bea-5931-808c-09d2c9dd942a")
-		(property "Reference" "#PWR081"
-			(at 43.18 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 43.18 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1055c63f-4a6b-5252-8c29-4889efdb060d")
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(reference "#PWR081")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 55.88 172.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "d55b4ce9-3b50-5c10-a7f2-5c284e199bc3")
-		(property "Reference" "H3"
-			(at 58.42 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 58.42 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 55.88 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 55.88 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f22754a5-87c5-5ce1-81a8-fe9fc063d46e")
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 55.88 175.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "e1edb99a-b9b6-531b-afad-055fab9436a5")
-		(property "Reference" "#PWR082"
-			(at 55.88 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 55.88 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 55.88 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 55.88 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b6947329-caa9-539f-9868-532be63e6f66")
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(reference "#PWR082")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 68.58 172.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "f631ffe3-bdc1-55cc-959d-5608e9c80a00")
-		(property "Reference" "H4"
-			(at 71.12 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 71.12 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 68.58 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 68.58 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f940b330-4f9a-51f9-b760-cb295c3eecca")
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 68.58 175.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "114ccf7f-72c0-5d5c-a2ab-4e62aee8f38f")
-		(property "Reference" "#PWR083"
-			(at 68.58 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 68.58 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "11f22f78-e640-551a-8f36-d496c873cc75")
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570"
-					(reference "#PWR083")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "lasercard rev A: USB interface for the Micro-Epsilon optoNCDT 1700.\nManufacturing: JLCPCB PCBA, 4 layers.\n\nPower nets:\n  +12V    11-24 V, < 300 mA  (barrel jack, laser pin 5)\n  +3V3    3.3 V, < 150 mA      (AP63203 buck)\n  +3V3ANA 3.3 V, < 5 mA        (ferrite from +3V3, VDDA and ADC clamp)\n  VBUS / VBUS_DBG  5 V from the USB hosts, not used as board supply\n\nAnalog input jumpers:\n  0-20 mA (default): JP1+JP2 closed (cut to open), JP3+JP4 open\n  0-10 V:            cut JP1+JP2, solder JP3+JP4\nRS422: solder JP on the RS422 sheet to connect USART2.\nFlashing: SWD (J SWD), or hold BOOT0 + reset, then USART1 via debug USB\n          (CP2102N) or USB DFU on the main USB-C."
-		(exclude_from_sim no)
-		(at 88.9 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "70dcdaab-8d60-5b9a-959c-dc779968809e")
-	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
-	)
-	(wire
-		(pts
-			(xy 76.2 76.2)
-			(xy 81.28 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cee24cd9-f77c-4b12-9328-f8e686be1543")
-	)
-	(label "LASER_SYNC"
-		(at 81.28 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "65df6603-a032-4df5-ac9c-e8e61ba80450")
-	)
-	(wire
-		(pts
-			(xy 127 55.88)
-			(xy 132.08 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d90fbb5-a3f3-4444-9f68-1efa501d4bc5")
-	)
-	(label "LASER_SYNC"
-		(at 127 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "07ac24e8-f640-4834-be96-eefa3df1ec19")
 	)
 	(embedded_fonts no)
 )
