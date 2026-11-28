@@ -56,7 +56,7 @@ Parts per board (LCSC, small quantity)
 
 | Part | Unit price | Note |
 |---|---|---|
-| STM32F072CBT6 (C81720) | ~$2.40 | extended |
+| STM32G0B1CBT6 (C2847904) | ~$1.80-2.30 | extended |
 | MAX3490EESA+T (C23404) | ~$2.08 | extended; SP3490 is a cheaper pin-compatible candidate (check datasheet) |
 | AP63203WU-7 (C780769) | ~$0.80-1.20 | extended |
 | CH340C (C84681) | ~$0.50 | replaces CP2102N (~$2.50) |
@@ -109,3 +109,8 @@ STM32F0)
 └──────────────────────────────┴───────────────────────────┴──────────────────────────┘
 ```
 Verify the chosen STM32 has enough flash and RAM.
+
+Check (2026-11-28): STM32F072CBT6 (128 KB flash, 16 KB RAM) fails, RAM 25.5 KB > 16 KB.
+Switched to STM32G0B1CBT6: 128 KB flash (85.6 KB = 65%, ~75% if Cortex-M0+ code is ~15% larger
+than M7), 144 KB RAM (25.5 KB = 18%). Same LQFP-48, crystal-less USB, 12-bit ADC + DMA,
+USART1/USB DFU bootloader. STM32G0B1CCT6 (256 KB flash) if more flash headroom is needed.
