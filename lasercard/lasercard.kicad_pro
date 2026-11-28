@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "A"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -694,13 +694,38 @@
       {
         "filename": "lasercard.kicad_sch",
         "name": "lasercard",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "7f767803-7d1d-533d-b6c5-6a4041d20570"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "7f767803-7d1d-533d-b6c5-6a4041d20570",
+      "lasercard"
+    ],
+    [
+      "02730867-38f9-5b4c-a908-2658fae51312",
+      "power"
+    ],
+    [
+      "1230af51-b039-5a30-95f7-24262ff82066",
+      "mcu"
+    ],
+    [
+      "59ae2f70-5f99-54e1-b16d-efeb74e6b1e1",
+      "usb"
+    ],
+    [
+      "9cb202ca-3818-563c-a2c0-23d9f12bb8b2",
+      "laser"
+    ],
+    [
+      "782e3e8a-87a4-59d0-bf21-10e89bbad067",
+      "rs422"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

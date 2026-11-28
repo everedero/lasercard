@@ -1131,31 +1131,31 @@
 		(at 127 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5b813025-de64-5910-8d19-e4f9e1fa80d5")
+		(uuid "a1c5c8e0-2650-54fc-be20-6943a6b195ef")
 	)
 	(junction
 		(at 149.86 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "22391f4f-2d4e-54ca-a586-1c7ae04c7402")
+		(uuid "45ec9d4a-3fbe-5e20-ae87-8737f92a7bac")
 	)
 	(junction
 		(at 149.86 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e25b476a-f45d-5c86-a2e2-815cf28d9422")
+		(uuid "75de4918-5334-581a-922a-320d68ba4e37")
 	)
 	(junction
 		(at 149.86 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bc4cbae9-54ad-5b5b-9acd-5612f7f3ba48")
+		(uuid "06e8e7d6-6b2a-59e6-8070-3713407bd093")
 	)
 	(junction
 		(at 149.86 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f680e8dd-7770-51bc-994d-b644ed80ac40")
+		(uuid "5b813025-de64-5910-8d19-e4f9e1fa80d5")
 	)
 	(wire
 		(pts
@@ -1166,7 +1166,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "66b9a0c9-8892-5a79-8daf-d3414ac35686")
+		(uuid "22391f4f-2d4e-54ca-a586-1c7ae04c7402")
 	)
 	(wire
 		(pts
@@ -1177,7 +1177,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "34d824b9-6f67-54a6-b5f7-64f297a7466c")
+		(uuid "e25b476a-f45d-5c86-a2e2-815cf28d9422")
 	)
 	(wire
 		(pts
@@ -1188,7 +1188,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "deb2e652-0d30-52b3-9e0e-41a454c7ed32")
+		(uuid "bc4cbae9-54ad-5b5b-9acd-5612f7f3ba48")
 	)
 	(wire
 		(pts
@@ -1199,7 +1199,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "74575688-c0c4-5ae1-b72d-4ec9581f69be")
+		(uuid "f680e8dd-7770-51bc-994d-b644ed80ac40")
 	)
 	(wire
 		(pts
@@ -1210,7 +1210,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b9dad77f-12ae-54cb-a9d6-92523b436c73")
+		(uuid "66b9a0c9-8892-5a79-8daf-d3414ac35686")
 	)
 	(wire
 		(pts
@@ -1221,7 +1221,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7ed61e67-4661-57b8-9dbb-d6582b1f17d8")
+		(uuid "34d824b9-6f67-54a6-b5f7-64f297a7466c")
 	)
 	(wire
 		(pts
@@ -1232,7 +1232,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f1049b3f-5d74-5765-bae9-bfaff5793d66")
+		(uuid "deb2e652-0d30-52b3-9e0e-41a454c7ed32")
 	)
 	(wire
 		(pts
@@ -1243,7 +1243,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e0154f3f-4c96-5266-82c9-423cac0467f3")
+		(uuid "74575688-c0c4-5ae1-b72d-4ec9581f69be")
 	)
 	(wire
 		(pts
@@ -1254,7 +1254,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "deb89dde-e6ba-5574-b8b0-7ae73ccb2871")
+		(uuid "b9dad77f-12ae-54cb-a9d6-92523b436c73")
 	)
 	(wire
 		(pts
@@ -1265,7 +1265,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "68c29279-82e2-5fcd-aca1-3f1ac4de0158")
+		(uuid "7ed61e67-4661-57b8-9dbb-d6582b1f17d8")
 	)
 	(wire
 		(pts
@@ -1276,7 +1276,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "784c7c4b-b71d-5248-a890-cea78d7dd160")
+		(uuid "f1049b3f-5d74-5765-bae9-bfaff5793d66")
 	)
 	(wire
 		(pts
@@ -1287,7 +1287,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "46735084-4b07-52b2-829d-88bd341e48bc")
+		(uuid "e0154f3f-4c96-5266-82c9-423cac0467f3")
 	)
 	(wire
 		(pts
@@ -1298,7 +1298,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3f51ced5-96b2-5ca7-a476-e3749b02b21a")
+		(uuid "deb89dde-e6ba-5574-b8b0-7ae73ccb2871")
 	)
 	(wire
 		(pts
@@ -1309,7 +1309,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8288be4e-14c0-5d19-aa2e-adfc394d442e")
+		(uuid "68c29279-82e2-5fcd-aca1-3f1ac4de0158")
 	)
 	(wire
 		(pts
@@ -1320,7 +1320,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c6895465-6e56-5079-97a7-868eab6b8f5a")
+		(uuid "784c7c4b-b71d-5248-a890-cea78d7dd160")
 	)
 	(wire
 		(pts
@@ -1331,7 +1331,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "65eb0f30-8956-5198-a421-66837de6fee0")
+		(uuid "46735084-4b07-52b2-829d-88bd341e48bc")
 	)
 	(wire
 		(pts
@@ -1342,7 +1342,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4e943835-ff69-53a0-bca9-e720b5e4efd8")
+		(uuid "3f51ced5-96b2-5ca7-a476-e3749b02b21a")
 	)
 	(wire
 		(pts
@@ -1353,7 +1353,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0d5b1c03-b0c8-531d-bf64-c59f0a04f1b5")
+		(uuid "8288be4e-14c0-5d19-aa2e-adfc394d442e")
 	)
 	(wire
 		(pts
@@ -1364,7 +1364,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ffc9c5f0-227c-5cdd-a526-82f7b69c54ed")
+		(uuid "c6895465-6e56-5079-97a7-868eab6b8f5a")
 	)
 	(symbol
 		(lib_id "Interface_UART:MAX3490xSA")
@@ -1374,7 +1374,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1957fcc1-7a73-5d77-acbf-eb4f89806d71")
+		(uuid "16f06f98-803f-5698-a380-d4e343a4ab4f")
 		(property "Reference" "U6"
 			(at 132.08 85.09 0)
 			(effects
@@ -1439,28 +1439,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "3c872412-10b7-539f-ac79-4a205143aaa9")
+			(uuid "c1d7ab6d-57e3-5ba3-8d18-ecf7e5b78e9d")
 		)
 		(pin "2"
-			(uuid "ea4458f2-fe97-5cd0-813b-a0b2b2d42f49")
+			(uuid "4585ec0e-b632-5c00-9962-d9db04420f31")
 		)
 		(pin "3"
-			(uuid "7db49ee0-b230-5953-ad40-77bb2b1f5e3d")
+			(uuid "1957fcc1-7a73-5d77-acbf-eb4f89806d71")
 		)
 		(pin "4"
-			(uuid "b8b5f596-b685-514c-bef7-89c81a5464d6")
+			(uuid "3c872412-10b7-539f-ac79-4a205143aaa9")
 		)
 		(pin "5"
-			(uuid "b7ea66c2-3d71-5b0c-acf0-5ba894c413d1")
+			(uuid "ea4458f2-fe97-5cd0-813b-a0b2b2d42f49")
 		)
 		(pin "6"
-			(uuid "085a3de4-d7d1-58fe-b0aa-c6c05364df38")
+			(uuid "7db49ee0-b230-5953-ad40-77bb2b1f5e3d")
 		)
 		(pin "7"
-			(uuid "b3fcaed0-f20d-567b-8739-fe98f0b442ff")
+			(uuid "b8b5f596-b685-514c-bef7-89c81a5464d6")
 		)
 		(pin "8"
-			(uuid "1217c4d0-00fc-5350-8902-b248c2f2cb13")
+			(uuid "b7ea66c2-3d71-5b0c-acf0-5ba894c413d1")
 		)
 		(instances
 			(project "lasercard"
@@ -1479,7 +1479,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "531b4897-6d92-506e-a29e-282e9de957d6")
+		(uuid "085a3de4-d7d1-58fe-b0aa-c6c05364df38")
 		(property "Reference" "#PWR086"
 			(at 127 78.74 0)
 			(effects
@@ -1525,7 +1525,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "61b6bda4-d120-55ef-8a7e-3c53ed36e099")
+			(uuid "b3fcaed0-f20d-567b-8739-fe98f0b442ff")
 		)
 		(instances
 			(project "lasercard"
@@ -1544,7 +1544,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "375c18a9-cd77-5e1e-a8b1-cc4f35a23082")
+		(uuid "1217c4d0-00fc-5350-8902-b248c2f2cb13")
 		(property "Reference" "C22"
 			(at 114.3 81.28 0)
 			(effects
@@ -1609,10 +1609,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b4b4252d-50bd-5cd3-a559-5a33c89f2a98")
+			(uuid "531b4897-6d92-506e-a29e-282e9de957d6")
 		)
 		(pin "2"
-			(uuid "48b3a3cb-843d-5cdb-b3f6-7e1b67950da4")
+			(uuid "61b6bda4-d120-55ef-8a7e-3c53ed36e099")
 		)
 		(instances
 			(project "lasercard"
@@ -1631,7 +1631,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "d378436c-dfd8-519e-8f46-2aae6955921c")
+		(uuid "375c18a9-cd77-5e1e-a8b1-cc4f35a23082")
 		(property "Reference" "#PWR087"
 			(at 111.76 90.17 0)
 			(effects
@@ -1677,7 +1677,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8814d1de-4873-5d0d-a9fb-d0621201a6c4")
+			(uuid "b4b4252d-50bd-5cd3-a559-5a33c89f2a98")
 		)
 		(instances
 			(project "lasercard"
@@ -1696,7 +1696,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "92e9a865-80ea-5862-8341-2f994380a9c4")
+		(uuid "48b3a3cb-843d-5cdb-b3f6-7e1b67950da4")
 		(property "Reference" "#PWR088"
 			(at 127 120.65 0)
 			(effects
@@ -1742,7 +1742,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c3ac4f4b-547d-5a4a-ad56-4050fb5e0e0c")
+			(uuid "d378436c-dfd8-519e-8f46-2aae6955921c")
 		)
 		(instances
 			(project "lasercard"
@@ -1761,7 +1761,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2777e54b-0525-55ea-8ef0-e1b1c1deba92")
+		(uuid "8814d1de-4873-5d0d-a9fb-d0621201a6c4")
 		(property "Reference" "R27"
 			(at 152.4 96.52 0)
 			(effects
@@ -1826,10 +1826,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a6294bc5-ff33-5959-9659-aae3b49784bc")
+			(uuid "92e9a865-80ea-5862-8341-2f994380a9c4")
 		)
 		(pin "2"
-			(uuid "4cebcc3b-49fe-5c83-a96d-0a6e18b2e0b9")
+			(uuid "c3ac4f4b-547d-5a4a-ad56-4050fb5e0e0c")
 		)
 		(instances
 			(project "lasercard"
@@ -1849,7 +1849,7 @@
 			)
 			(justify left)
 		)
-		(uuid "04eaec8a-d704-52b3-aa24-fe2731f76780")
+		(uuid "2777e54b-0525-55ea-8ef0-e1b1c1deba92")
 	)
 	(hierarchical_label "LASER_TX_N"
 		(shape bidirectional)
@@ -1860,7 +1860,7 @@
 			)
 			(justify left)
 		)
-		(uuid "876a22da-9bdc-5784-8af8-fbfd0632d75c")
+		(uuid "a6294bc5-ff33-5959-9659-aae3b49784bc")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -1870,7 +1870,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid "6b9bde7f-6f7c-5b21-b411-0321c1d82e6a")
+		(uuid "4cebcc3b-49fe-5c83-a96d-0a6e18b2e0b9")
 		(property "Reference" "R28"
 			(at 152.4 106.68 0)
 			(effects
@@ -1935,10 +1935,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "94ada238-5bea-5931-808c-09d2c9dd942a")
+			(uuid "04eaec8a-d704-52b3-aa24-fe2731f76780")
 		)
 		(pin "2"
-			(uuid "1055c63f-4a6b-5252-8c29-4889efdb060d")
+			(uuid "876a22da-9bdc-5784-8af8-fbfd0632d75c")
 		)
 		(instances
 			(project "lasercard"
@@ -1958,7 +1958,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d55b4ce9-3b50-5c10-a7f2-5c284e199bc3")
+		(uuid "6b9bde7f-6f7c-5b21-b411-0321c1d82e6a")
 	)
 	(hierarchical_label "LASER_RX_P"
 		(shape bidirectional)
@@ -1969,7 +1969,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f22754a5-87c5-5ce1-81a8-fe9fc063d46e")
+		(uuid "94ada238-5bea-5931-808c-09d2c9dd942a")
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
@@ -1979,7 +1979,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "e1edb99a-b9b6-531b-afad-055fab9436a5")
+		(uuid "1055c63f-4a6b-5252-8c29-4889efdb060d")
 		(property "Reference" "JP6"
 			(at 104.14 92.71 0)
 			(effects
@@ -2024,10 +2024,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b6947329-caa9-539f-9868-532be63e6f66")
+			(uuid "d55b4ce9-3b50-5c10-a7f2-5c284e199bc3")
 		)
 		(pin "2"
-			(uuid "f631ffe3-bdc1-55cc-959d-5608e9c80a00")
+			(uuid "f22754a5-87c5-5ce1-81a8-fe9fc063d46e")
 		)
 		(instances
 			(project "lasercard"
@@ -2047,7 +2047,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f940b330-4f9a-51f9-b760-cb295c3eecca")
+		(uuid "e1edb99a-b9b6-531b-afad-055fab9436a5")
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
@@ -2057,7 +2057,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "114ccf7f-72c0-5d5c-a2ab-4e62aee8f38f")
+		(uuid "b6947329-caa9-539f-9868-532be63e6f66")
 		(property "Reference" "JP7"
 			(at 104.14 102.87 0)
 			(effects
@@ -2102,10 +2102,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "11f22f78-e640-551a-8f36-d496c873cc75")
+			(uuid "f631ffe3-bdc1-55cc-959d-5608e9c80a00")
 		)
 		(pin "2"
-			(uuid "70dcdaab-8d60-5b9a-959c-dc779968809e")
+			(uuid "f940b330-4f9a-51f9-b760-cb295c3eecca")
 		)
 		(instances
 			(project "lasercard"
@@ -2125,7 +2125,7 @@
 			)
 			(justify right)
 		)
-		(uuid "5aafaf93-165a-5c24-a0bb-6fa13981afd9")
+		(uuid "114ccf7f-72c0-5d5c-a2ab-4e62aee8f38f")
 	)
 	(text "Sensor Tx+/- (pins 1/2) go to the receiver A/B, terminated by 120R.\nDriver Y/Z go to sensor Rx+/- (pins 12/11). The 120R is not fitted:\nthe sensor terminates its own receiver.\nClose both jumpers to connect USART2. Open, they free PA2/PA3."
 		(exclude_from_sim no)
@@ -2136,7 +2136,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "b3c58ccf-13ab-596a-b6f2-4d31b60e35ef")
+		(uuid "11f22f78-e640-551a-8f36-d496c873cc75")
 	)
 	(embedded_fonts no)
 )
