@@ -17,7 +17,7 @@ displacements.
 * We mostly use the laser analog behaviour. Switching output 1 and 2 are cabled to GPIOs.
 * We try to design a full duplex differential RS422
 communication too, but it’s more like an experimental feature.
-* Everything is powered from one 12V power jack.
+* Everything is powered from one 12V power jack. It is compatible with 24V too.
 * Default behaviour is 0-20mA for the analog line. We try to make it survive in case the user
 switches to 0-10V while current mode is selected. We also provide a 0-10V option.
 
@@ -56,6 +56,14 @@ JLCPCB, 64x64mm, 4 layers, 5 boards
 | Hand soldering by JLC | $0 (done at home) |
 | Parts | 5 x ~$8 = ~$40 |
 | **Total** | **~$85-100** for 5 boards, plus ~$15-25 shipping/VAT, plus ~$11 of hand-soldered parts |
+
+Power input (2026-11-28): 11 V to 24 V, 12 V or 24 V supply (the laser's nominal is 24 V, range 11-30 V,
+150 mA max). Max 24 V is set by the PJ-102AH jack rating (24 V, 5 A). The rest is good to 28 V:
+- Q1 DMP6350S-7 (60 V P-FET, C155308) with a 12 V zener (BZT52-C12X, C550251) clamping Vgs.
+- TVS SMBJ28A (C178227).
+- 50 V input caps (CL31A106KBHNNNE, C13585).
+- AP63203 buck, rated to 32 V.
+Power: 4.2 W worst case at 24 V (laser 3.6 W + 3V3 side 0.6 W, ~175 mA). The net keeps the name `+12V`.
 
 Laser posts (J7): no catalog part found that is confirmed to mate with ODU 0.6mm contacts.
 Candidate: Promax machined PCB pin, D0.60 +/-0.02mm, offered for 0.80mm holes (matches the footprint

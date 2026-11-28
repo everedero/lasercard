@@ -5,7 +5,7 @@
 	(uuid "c3b5915c-4111-5128-b43e-db95420ebe46")
 	(paper "A4")
 	(title_block
-		(title "Power: 12V input, 3V3 buck, 3V3ANA")
+		(title "Power: 11-24V input, 3V3 buck, 3V3ANA")
 		(date "2026-11-28")
 		(rev "A")
 		(company "hacknfix")
@@ -844,6 +844,178 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27)
+						(xy -1.27 1.27)
+						(xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27)
+						(xy 1.27 1.27)
+						(xy -1.27 0)
+						(xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2786,133 +2958,139 @@
 		(at 127 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6ea84bec-93e8-5420-8c01-46a21e62581b")
+		(uuid "b21a7518-e627-5ec9-9e6d-3cbc608ab891")
 	)
 	(junction
 		(at 144.78 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f6cae9f1-a1ac-5887-ae72-cb03604a6fcc")
+		(uuid "b6b1581e-6d2b-50d9-b81a-7a2adb992133")
 	)
 	(junction
 		(at 195.58 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "55b0cfb1-6922-504a-8281-2f806f9a7c3e")
+		(uuid "30ca210b-7516-56c2-ad33-65294c8ba06f")
 	)
 	(junction
 		(at 210.82 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b21a7518-e627-5ec9-9e6d-3cbc608ab891")
+		(uuid "37b6b849-75fd-5053-a670-3e1659972953")
 	)
 	(junction
 		(at 185.42 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b6b1581e-6d2b-50d9-b81a-7a2adb992133")
+		(uuid "ac90a8b5-5198-5533-8268-12a98b4fc5e4")
 	)
 	(junction
 		(at 58.42 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "30ca210b-7516-56c2-ad33-65294c8ba06f")
-	)
-	(junction
-		(at 203.2 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "37b6b849-75fd-5053-a670-3e1659972953")
-	)
-	(junction
-		(at 220.98 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ac90a8b5-5198-5533-8268-12a98b4fc5e4")
-	)
-	(junction
-		(at 106.68 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
 		(uuid "6b17323c-811f-566e-a5cd-50511ab40ca0")
 	)
 	(junction
-		(at 66.04 50.8)
+		(at 71.12 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e2766db-008c-5c7b-9a3c-df91c8a20828")
 	)
 	(junction
-		(at 38.1 58.42)
+		(at 203.2 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d84e746-977a-5859-9fb6-1fe16688c37e")
 	)
 	(junction
-		(at 119.38 152.4)
+		(at 220.98 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d64c890b-1ade-5fbc-bad2-f7ea3e373e20")
 	)
 	(junction
-		(at 78.74 50.8)
+		(at 106.68 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8535913e-8fdb-5b01-8a77-dcce1bf3d754")
 	)
 	(junction
-		(at 88.9 50.8)
+		(at 38.1 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a756f20-47a4-5698-acbf-c4151e0e36cb")
 	)
 	(junction
-		(at 104.14 50.8)
+		(at 85.09 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c36c4b1-137b-58bc-9a1c-d755f23f678f")
 	)
 	(junction
-		(at 137.16 152.4)
+		(at 119.38 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3cdf059f-ece1-51cd-a7f8-407e62d3cc9f")
 	)
 	(junction
-		(at 170.18 101.6)
+		(at 50.8 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f11e4e3-9b41-5d14-a509-0b5fdf002a76")
 	)
 	(junction
-		(at 116.84 101.6)
+		(at 88.9 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e88da54-95c9-5604-802b-11f4f35d54e6")
 	)
 	(junction
-		(at 96.52 50.8)
+		(at 104.14 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ae13e309-3a74-5c00-a064-7548315c5d65")
 	)
 	(junction
-		(at 124.46 101.6)
+		(at 137.16 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bfcb0ef6-e825-5ffa-82de-58d40a5b53a8")
 	)
 	(junction
-		(at 175.26 101.6)
+		(at 170.18 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a0bdd65-f9b8-5e4c-93e0-d28dc32f8ed7")
 	)
 	(junction
-		(at 152.4 101.6)
+		(at 116.84 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "12afb3da-797a-5ddb-a422-c34ec9351a31")
+	)
+	(junction
+		(at 96.52 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acb86928-68b9-57e7-9b11-dd33f2fb70f8")
+	)
+	(junction
+		(at 124.46 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0255af34-3a0d-59d0-adc6-f3b6c027659d")
+	)
+	(junction
+		(at 175.26 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f00f0bd-6df6-54d3-a2ac-5f9e89cd0995")
+	)
+	(junction
+		(at 152.4 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f66843fa-ab35-5bc7-b1ee-1512dd9a2ee7")
 	)
 	(wire
 		(pts
@@ -2923,7 +3101,18 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "acb86928-68b9-57e7-9b11-dd33f2fb70f8")
+		(uuid "4ea6a328-906c-579f-a1f6-e1fd2bc0a4c3")
+	)
+	(wire
+		(pts
+			(xy 50.8 58.42)
+			(xy 58.42 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bac10d64-f272-509b-82e5-c5be6f2efe29")
 	)
 	(wire
 		(pts
@@ -2934,7 +3123,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0255af34-3a0d-59d0-adc6-f3b6c027659d")
+		(uuid "b4596491-5b64-5eaa-bee4-634f757d67a4")
 	)
 	(wire
 		(pts
@@ -2945,7 +3134,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7f00f0bd-6df6-54d3-a2ac-5f9e89cd0995")
+		(uuid "ef1aa918-be36-5078-ab46-3a13066df1bc")
 	)
 	(wire
 		(pts
@@ -2956,7 +3145,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f66843fa-ab35-5bc7-b1ee-1512dd9a2ee7")
+		(uuid "aa78e359-f740-5bde-a8cf-f583cc257788")
 	)
 	(wire
 		(pts
@@ -2967,29 +3156,29 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4ea6a328-906c-579f-a1f6-e1fd2bc0a4c3")
+		(uuid "1efbdbf9-dd5d-5ae3-a5ff-870c40858c03")
 	)
 	(wire
 		(pts
-			(xy 66.04 50.8)
-			(xy 66.04 53.34)
+			(xy 71.12 50.8)
+			(xy 71.12 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bac10d64-f272-509b-82e5-c5be6f2efe29")
+		(uuid "4ac3b264-7c6a-53c0-bed6-8f3c8abd7b6d")
 	)
 	(wire
 		(pts
-			(xy 78.74 50.8)
-			(xy 78.74 53.34)
+			(xy 85.09 50.8)
+			(xy 85.09 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b4596491-5b64-5eaa-bee4-634f757d67a4")
+		(uuid "4cabe6df-fd39-525d-a8f7-62e635aacf75")
 	)
 	(wire
 		(pts
@@ -3000,7 +3189,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ef1aa918-be36-5078-ab46-3a13066df1bc")
+		(uuid "708bdffc-513c-5c30-a8e7-9016f3729c05")
 	)
 	(wire
 		(pts
@@ -3011,7 +3200,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aa78e359-f740-5bde-a8cf-f583cc257788")
+		(uuid "472e9969-e708-5b8a-ae4e-df4ee5acfc64")
 	)
 	(wire
 		(pts
@@ -3022,7 +3211,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1efbdbf9-dd5d-5ae3-a5ff-870c40858c03")
+		(uuid "aba2c41b-f2a5-5e6d-85e3-4799fa5b2e22")
 	)
 	(wire
 		(pts
@@ -3033,7 +3222,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4ac3b264-7c6a-53c0-bed6-8f3c8abd7b6d")
+		(uuid "f8ac0d3c-dea3-5cb8-84de-1e8ff0e2330c")
 	)
 	(wire
 		(pts
@@ -3044,7 +3233,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4cabe6df-fd39-525d-a8f7-62e635aacf75")
+		(uuid "c441fc8d-3e41-5f35-a42c-19fccec175d7")
 	)
 	(wire
 		(pts
@@ -3055,7 +3244,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "708bdffc-513c-5c30-a8e7-9016f3729c05")
+		(uuid "e83b27b6-98c8-5938-b8d1-0d1b2fde510d")
 	)
 	(wire
 		(pts
@@ -3066,7 +3255,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "472e9969-e708-5b8a-ae4e-df4ee5acfc64")
+		(uuid "0902f250-dfa2-5a1c-9d52-40d5849a3f46")
 	)
 	(wire
 		(pts
@@ -3077,7 +3266,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aba2c41b-f2a5-5e6d-85e3-4799fa5b2e22")
+		(uuid "ec8a94e1-8b61-5bde-8416-ac5ccc086e37")
 	)
 	(wire
 		(pts
@@ -3088,7 +3277,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f8ac0d3c-dea3-5cb8-84de-1e8ff0e2330c")
+		(uuid "a7494ab3-3411-5b8e-a1a4-3a98fef09d1d")
 	)
 	(wire
 		(pts
@@ -3099,7 +3288,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c441fc8d-3e41-5f35-a42c-19fccec175d7")
+		(uuid "1eb793b2-57d7-58e6-a823-4f0d8f051dea")
 	)
 	(wire
 		(pts
@@ -3110,7 +3299,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e83b27b6-98c8-5938-b8d1-0d1b2fde510d")
+		(uuid "6643a5ce-66f5-5e46-83df-c80cff9a7bd1")
 	)
 	(wire
 		(pts
@@ -3121,7 +3310,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0902f250-dfa2-5a1c-9d52-40d5849a3f46")
+		(uuid "82a8ad28-7a69-5d42-873c-c6e68e1aa425")
 	)
 	(wire
 		(pts
@@ -3132,7 +3321,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ec8a94e1-8b61-5bde-8416-ac5ccc086e37")
+		(uuid "45523a2b-57b5-54f2-96a6-074ed6a6efee")
 	)
 	(wire
 		(pts
@@ -3143,7 +3332,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a7494ab3-3411-5b8e-a1a4-3a98fef09d1d")
+		(uuid "7b3434a1-4ef9-5e4e-b198-5a80b60911ed")
 	)
 	(wire
 		(pts
@@ -3154,7 +3343,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1eb793b2-57d7-58e6-a823-4f0d8f051dea")
+		(uuid "1afe36a0-db81-551a-999c-c3da8d624e9a")
 	)
 	(wire
 		(pts
@@ -3165,7 +3354,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6643a5ce-66f5-5e46-83df-c80cff9a7bd1")
+		(uuid "55d326f1-c95a-5597-a621-5e72009ff1ad")
 	)
 	(wire
 		(pts
@@ -3176,7 +3365,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "82a8ad28-7a69-5d42-873c-c6e68e1aa425")
+		(uuid "21a1de93-25ec-5232-bb19-483be9b20ff1")
 	)
 	(wire
 		(pts
@@ -3187,7 +3376,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "45523a2b-57b5-54f2-96a6-074ed6a6efee")
+		(uuid "4c957c6d-007e-550c-88df-794a03994898")
 	)
 	(wire
 		(pts
@@ -3198,7 +3387,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7b3434a1-4ef9-5e4e-b198-5a80b60911ed")
+		(uuid "e49323ce-4989-5cbd-81ab-0ceb497df63f")
 	)
 	(wire
 		(pts
@@ -3209,7 +3398,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1afe36a0-db81-551a-999c-c3da8d624e9a")
+		(uuid "7732d52e-c368-5528-889b-fe71323bad21")
 	)
 	(wire
 		(pts
@@ -3220,7 +3409,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "55d326f1-c95a-5597-a621-5e72009ff1ad")
+		(uuid "5a9c2e8d-63ba-557a-ba4f-3209d7287fca")
 	)
 	(wire
 		(pts
@@ -3231,7 +3420,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "21a1de93-25ec-5232-bb19-483be9b20ff1")
+		(uuid "3cc6b068-c4b9-5428-a0f6-b1e51632dca5")
 	)
 	(wire
 		(pts
@@ -3242,7 +3431,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4c957c6d-007e-550c-88df-794a03994898")
+		(uuid "ead4a9b9-e138-581d-adfd-b7772192f074")
 	)
 	(wire
 		(pts
@@ -3253,7 +3442,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e49323ce-4989-5cbd-81ab-0ceb497df63f")
+		(uuid "6cbcb6bf-3a18-5429-a9fd-537d58cdc530")
 	)
 	(wire
 		(pts
@@ -3264,7 +3453,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7732d52e-c368-5528-889b-fe71323bad21")
+		(uuid "60770b59-2c9f-5144-b146-b7576cb3da86")
 	)
 	(wire
 		(pts
@@ -3275,7 +3464,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5a9c2e8d-63ba-557a-ba4f-3209d7287fca")
+		(uuid "336a07fb-7c54-5b35-ae72-e39b22fa37ca")
 	)
 	(wire
 		(pts
@@ -3286,7 +3475,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3cc6b068-c4b9-5428-a0f6-b1e51632dca5")
+		(uuid "094f8936-fcb0-5654-ad3f-4d7aeebd4c13")
 	)
 	(wire
 		(pts
@@ -3297,7 +3486,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ead4a9b9-e138-581d-adfd-b7772192f074")
+		(uuid "fc44aeb7-0371-5bc8-83a3-5fb80240037f")
 	)
 	(wire
 		(pts
@@ -3308,7 +3497,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6cbcb6bf-3a18-5429-a9fd-537d58cdc530")
+		(uuid "1edd1650-31dd-5161-96ef-e99c0ce1a963")
 	)
 	(wire
 		(pts
@@ -3319,7 +3508,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "60770b59-2c9f-5144-b146-b7576cb3da86")
+		(uuid "408a34a0-5b0c-5d1d-9395-52896c73421a")
 	)
 	(wire
 		(pts
@@ -3330,7 +3519,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "336a07fb-7c54-5b35-ae72-e39b22fa37ca")
+		(uuid "b38bce91-c3ad-5fde-b140-88b29c668357")
 	)
 	(wire
 		(pts
@@ -3341,7 +3530,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "094f8936-fcb0-5654-ad3f-4d7aeebd4c13")
+		(uuid "22da2302-da4b-57bc-a768-387cad94ed7b")
 	)
 	(wire
 		(pts
@@ -3352,7 +3541,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fc44aeb7-0371-5bc8-83a3-5fb80240037f")
+		(uuid "cc15673a-7d5b-5ac4-888a-cb92635cf4ef")
 	)
 	(symbol
 		(lib_id "Connector:Barrel_Jack_Switch")
@@ -3475,7 +3664,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AO3407A"
+		(property "Value" "DMP6350S"
 			(at 50.8 43.18 90)
 			(effects
 				(font
@@ -3511,7 +3700,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Alpha & Omega"
+		(property "Manufacturer" "Diodes Inc."
 			(at 50.8 53.34 90)
 			(effects
 				(font
@@ -3520,7 +3709,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "AO3407A"
+		(property "MPN" "DMP6350S-7"
 			(at 50.8 53.34 90)
 			(effects
 				(font
@@ -3529,7 +3718,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C15155"
+		(property "LCSC" "C155308"
 			(at 50.8 53.34 90)
 			(effects
 				(font
@@ -3718,6 +3907,102 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener")
+		(at 58.42 54.61 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4a26fcea-5a9e-5bf0-b009-0ff18ec16782")
+		(property "Reference" "D1"
+			(at 60.96 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12V"
+			(at 60.96 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 58.42 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 58.42 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 58.42 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "BZT52-C12X"
+			(at 58.42 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C550251"
+			(at 58.42 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "693a4015-37d9-58c6-9343-22d5de935e33")
+		)
+		(pin "2"
+			(uuid "51838015-0513-5d34-9b17-ad7141e76b59")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/02730867-38f9-5b4c-a908-2658fae51312"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 38.1 60.96 0)
 		(unit 1)
@@ -3725,7 +4010,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "4a26fcea-5a9e-5bf0-b009-0ff18ec16782")
+		(uuid "19a0875e-b764-528f-9bcf-86fc4cad61a9")
 		(property "Reference" "#PWR002"
 			(at 38.1 64.77 0)
 			(effects
@@ -3771,7 +4056,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "693a4015-37d9-58c6-9343-22d5de935e33")
+			(uuid "b7fbecf8-4c75-5db7-b1f8-0ebe836476c6")
 		)
 		(instances
 			(project "lasercard"
@@ -3790,7 +4075,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "51838015-0513-5d34-9b17-ad7141e76b59")
+		(uuid "1975f11d-7c3f-568c-86ac-8d0345837292")
 		(property "Reference" "#PWR003"
 			(at 43.18 60.96 0)
 			(effects
@@ -3836,7 +4121,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "19a0875e-b764-528f-9bcf-86fc4cad61a9")
+			(uuid "edc262c2-37bb-5610-af88-63ed0b8be486")
 		)
 		(instances
 			(project "lasercard"
@@ -3855,7 +4140,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "b7fbecf8-4c75-5db7-b1f8-0ebe836476c6")
+		(uuid "017dc378-3d96-5d05-a075-966f72d83cfb")
 		(property "Reference" "#PWR004"
 			(at 58.42 53.34 0)
 			(effects
@@ -3901,7 +4186,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1975f11d-7c3f-568c-86ac-8d0345837292")
+			(uuid "0a4f1e04-b177-59f2-817f-f8996711db8d")
 		)
 		(instances
 			(project "lasercard"
@@ -3914,15 +4199,15 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 66.04 57.15 90)
+		(at 71.12 57.15 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "edc262c2-37bb-5610-af88-63ed0b8be486")
-		(property "Reference" "D1"
-			(at 68.58 55.88 90)
+		(uuid "721b636c-3219-5cfe-9183-dc94d075023e")
+		(property "Reference" "D2"
+			(at 73.66 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3930,8 +4215,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SMBJ15CA"
-			(at 68.58 58.42 90)
+		(property "Value" "SMBJ28A"
+			(at 73.66 58.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3940,7 +4225,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 66.04 57.15 90)
+			(at 71.12 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3949,7 +4234,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 57.15 90)
+			(at 71.12 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3958,7 +4243,7 @@
 			)
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 66.04 57.15 90)
+			(at 71.12 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3967,7 +4252,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
-			(at 66.04 57.15 90)
+			(at 71.12 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3975,8 +4260,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "SMBJ15CA"
-			(at 66.04 57.15 90)
+		(property "MPN" "SMBJ28A"
+			(at 71.12 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3984,76 +4269,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C78809"
-			(at 66.04 57.15 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "017dc378-3d96-5d05-a075-966f72d83cfb")
-		)
-		(pin "2"
-			(uuid "0a4f1e04-b177-59f2-817f-f8996711db8d")
-		)
-		(instances
-			(project "lasercard"
-				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/02730867-38f9-5b4c-a908-2658fae51312"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 66.04 60.96 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "721b636c-3219-5cfe-9183-dc94d075023e")
-		(property "Reference" "#PWR005"
-			(at 66.04 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 66.04 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 66.04 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 66.04 60.96 0)
+		(property "LCSC" "C178227"
+			(at 71.12 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4063,6 +4280,74 @@
 		)
 		(pin "1"
 			(uuid "0f18247e-9b43-59cd-8d7c-426b5c90509a")
+		)
+		(pin "2"
+			(uuid "9c3e3d1f-06ba-5a03-827a-9c7a08bc1d4d")
+		)
+		(instances
+			(project "lasercard"
+				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/02730867-38f9-5b4c-a908-2658fae51312"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 60.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "fd6d3230-a688-5817-92fd-b53ae34b4cc3")
+		(property "Reference" "#PWR005"
+			(at 71.12 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "79fcafda-ec21-5368-bbc3-30fc0438ac04")
 		)
 		(instances
 			(project "lasercard"
@@ -4075,15 +4360,15 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 78.74 57.15 0)
+		(at 85.09 57.15 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9c3e3d1f-06ba-5a03-827a-9c7a08bc1d4d")
+		(uuid "4cc79c30-03c6-5041-bb12-96af2ad924dd")
 		(property "Reference" "C1"
-			(at 81.28 55.88 0)
+			(at 87.63 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4091,8 +4376,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u 25V"
-			(at 81.28 58.42 0)
+		(property "Value" "10u 50V"
+			(at 87.63 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4101,7 +4386,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 78.74 57.15 0)
+			(at 85.09 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4110,7 +4395,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 57.15 0)
+			(at 85.09 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4119,7 +4404,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 78.74 57.15 0)
+			(at 85.09 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4128,7 +4413,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 78.74 57.15 0)
+			(at 85.09 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4136,8 +4421,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL31A106KAHNNNE"
-			(at 78.74 57.15 0)
+		(property "MPN" "CL31A106KBHNNNE"
+			(at 85.09 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4146,7 +4431,7 @@
 			)
 		)
 		(property "LCSC" "C13585"
-			(at 78.74 57.15 0)
+			(at 85.09 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4155,10 +4440,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "fd6d3230-a688-5817-92fd-b53ae34b4cc3")
+			(uuid "69a71ba1-f968-5e95-8723-fee01a515955")
 		)
 		(pin "2"
-			(uuid "79fcafda-ec21-5368-bbc3-30fc0438ac04")
+			(uuid "be6ff109-c132-55e8-a930-29402df5a461")
 		)
 		(instances
 			(project "lasercard"
@@ -4171,15 +4456,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 60.96 0)
+		(at 85.09 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "4cc79c30-03c6-5041-bb12-96af2ad924dd")
+		(uuid "468f7815-4ee1-5298-83c8-736336246723")
 		(property "Reference" "#PWR006"
-			(at 78.74 64.77 0)
+			(at 85.09 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4188,7 +4473,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 64.77 0)
+			(at 85.09 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4196,7 +4481,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 60.96 0)
+			(at 85.09 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4205,7 +4490,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 60.96 0)
+			(at 85.09 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4214,7 +4499,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 60.96 0)
+			(at 85.09 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4223,7 +4508,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "69a71ba1-f968-5e95-8723-fee01a515955")
+			(uuid "acae6689-9fb7-526e-bf9d-b03359ff4cc3")
 		)
 		(instances
 			(project "lasercard"
@@ -4242,7 +4527,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "be6ff109-c132-55e8-a930-29402df5a461")
+		(uuid "5af58f37-0102-5cad-9b3e-1a6e08d10e64")
 		(property "Reference" "TP1"
 			(at 90.17 44.45 0)
 			(effects
@@ -4289,7 +4574,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "468f7815-4ee1-5298-83c8-736336246723")
+			(uuid "de21de74-edd7-54fe-a48a-4d3e437f96dc")
 		)
 		(instances
 			(project "lasercard"
@@ -4308,7 +4593,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "acae6689-9fb7-526e-bf9d-b03359ff4cc3")
+		(uuid "44449510-7540-5e4b-a0ec-a24ed774c994")
 		(property "Reference" "R2"
 			(at 99.06 55.88 0)
 			(effects
@@ -4318,7 +4603,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "15k"
 			(at 99.06 58.42 0)
 			(effects
 				(font
@@ -4363,7 +4648,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0603WAF1502T5E"
 			(at 96.52 57.15 0)
 			(effects
 				(font
@@ -4372,7 +4657,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C22809"
 			(at 96.52 57.15 0)
 			(effects
 				(font
@@ -4382,10 +4667,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5af58f37-0102-5cad-9b3e-1a6e08d10e64")
+			(uuid "3dbb7bbf-cc02-50f0-a98b-bd0ec2109bc7")
 		)
 		(pin "2"
-			(uuid "de21de74-edd7-54fe-a48a-4d3e437f96dc")
+			(uuid "b4f9b436-fec9-5fcc-b478-1a7180ae6d2e")
 		)
 		(instances
 			(project "lasercard"
@@ -4404,8 +4689,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "44449510-7540-5e4b-a0ec-a24ed774c994")
-		(property "Reference" "D2"
+		(uuid "99ce92db-1127-596d-903c-da3b12b9f1e9")
+		(property "Reference" "D3"
 			(at 99.06 66.04 90)
 			(effects
 				(font
@@ -4478,15 +4763,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "3dbb7bbf-cc02-50f0-a98b-bd0ec2109bc7")
+			(uuid "669c9436-5d83-5971-aca9-4418cd95dd53")
 		)
 		(pin "2"
-			(uuid "b4f9b436-fec9-5fcc-b478-1a7180ae6d2e")
+			(uuid "1da86ef7-0d37-5b16-8b37-2f7fa5530586")
 		)
 		(instances
 			(project "lasercard"
 				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/02730867-38f9-5b4c-a908-2658fae51312"
-					(reference "D2")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -4500,7 +4785,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "99ce92db-1127-596d-903c-da3b12b9f1e9")
+		(uuid "dc406455-b5ce-510f-bbe8-f46509b973d8")
 		(property "Reference" "#PWR007"
 			(at 96.52 74.93 0)
 			(effects
@@ -4546,7 +4831,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "669c9436-5d83-5971-aca9-4418cd95dd53")
+			(uuid "2032058b-b802-58b7-8003-f5f3956d5225")
 		)
 		(instances
 			(project "lasercard"
@@ -4565,7 +4850,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid "1da86ef7-0d37-5b16-8b37-2f7fa5530586")
+		(uuid "11aade38-574f-58ca-8bba-fb363b211703")
 		(property "Reference" "J2"
 			(at 109.22 52.07 0)
 			(effects
@@ -4639,10 +4924,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "dc406455-b5ce-510f-bbe8-f46509b973d8")
+			(uuid "1ec975c0-3c4e-5c65-b22b-585e7736c6df")
 		)
 		(pin "2"
-			(uuid "2032058b-b802-58b7-8003-f5f3956d5225")
+			(uuid "326854f5-1ad7-5e96-817e-94a3f9a7c3e5")
 		)
 		(instances
 			(project "lasercard"
@@ -4661,7 +4946,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "11aade38-574f-58ca-8bba-fb363b211703")
+		(uuid "8fd27ea0-8260-5cd0-acd2-159d87af69dc")
 		(property "Reference" "#PWR008"
 			(at 101.6 64.77 0)
 			(effects
@@ -4707,7 +4992,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1ec975c0-3c4e-5c65-b22b-585e7736c6df")
+			(uuid "0afeaa26-b19b-5953-9360-54329594097a")
 		)
 		(instances
 			(project "lasercard"
@@ -4726,7 +5011,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "326854f5-1ad7-5e96-817e-94a3f9a7c3e5")
+		(uuid "e8d8c21c-e205-597a-8849-8d779dcf56a1")
 		(property "Reference" "#PWR009"
 			(at 116.84 53.34 0)
 			(effects
@@ -4772,7 +5057,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8fd27ea0-8260-5cd0-acd2-159d87af69dc")
+			(uuid "012d8c82-2a20-5ff0-a60c-6dcf31465378")
 		)
 		(instances
 			(project "lasercard"
@@ -4783,7 +5068,7 @@
 			)
 		)
 	)
-	(text "+12V input: 11.4 V to 13 V, < 300 mA.\nThe laser needs 11 V minimum, so Q1 (P-FET)\nis used for reverse polarity instead of a diode.\nVgs max of AO3407A is 20 V: OK for a 12 V input.\nLED: (12 V - 2 V) / 10k = 1 mA."
+	(text "+12V net: 11 V to 24 V input (12 V or 24 V supply), < 300 mA.\nMax 24 V: rating of J1 (PJ-102AH 24 V, 5 A). Laser: 11-30 V, 150 mA.\nQ1 (P-FET, 60 V) for reverse polarity: no diode drop, laser needs 11 V.\nD1 clamps Vgs to 12 V (Vgs max 20 V). D2 SMBJ28A: standoff 28 V.\nLED: (12 V - 2 V) / 15k = 0.7 mA, 1.5 mA / 33 mW at 24 V."
 		(exclude_from_sim no)
 		(at 20.32 76.2 0)
 		(effects
@@ -4792,7 +5077,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "0afeaa26-b19b-5953-9360-54329594097a")
+		(uuid "b5ccfd43-282c-51de-a18a-3c86ea25c95d")
 	)
 	(symbol
 		(lib_id "Regulator_Switching:AP63203WU")
@@ -4802,7 +5087,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e8d8c21c-e205-597a-8849-8d779dcf56a1")
+		(uuid "1089ca89-02b4-577c-874e-9550313b8bae")
 		(property "Reference" "U1"
 			(at 129.54 97.79 0)
 			(effects
@@ -4876,22 +5161,22 @@
 			)
 		)
 		(pin "1"
-			(uuid "012d8c82-2a20-5ff0-a60c-6dcf31465378")
-		)
-		(pin "2"
-			(uuid "b5ccfd43-282c-51de-a18a-3c86ea25c95d")
-		)
-		(pin "3"
-			(uuid "1089ca89-02b4-577c-874e-9550313b8bae")
-		)
-		(pin "4"
 			(uuid "e492a46c-3219-5318-9189-e046b987cfe6")
 		)
-		(pin "5"
+		(pin "2"
 			(uuid "dc3b88ec-8236-5404-b7a4-1428b6a9104a")
 		)
-		(pin "6"
+		(pin "3"
 			(uuid "118e95c5-0622-5a9b-900d-61e572301d68")
+		)
+		(pin "4"
+			(uuid "13d3526e-2083-5b0c-87e2-55110e56fc8c")
+		)
+		(pin "5"
+			(uuid "7b1cb31c-1b35-5460-9447-2873e80b3bd2")
+		)
+		(pin "6"
+			(uuid "d1acdcac-9e28-5b92-ba6a-5f16c6b91364")
 		)
 		(instances
 			(project "lasercard"
@@ -4910,7 +5195,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "13d3526e-2083-5b0c-87e2-55110e56fc8c")
+		(uuid "8b374574-5b1c-57d6-9189-a4400fb462a1")
 		(property "Reference" "#PWR010"
 			(at 101.6 104.14 0)
 			(effects
@@ -4956,7 +5241,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7b1cb31c-1b35-5460-9447-2873e80b3bd2")
+			(uuid "83d24c94-f80e-5708-9524-00be8cbbc445")
 		)
 		(instances
 			(project "lasercard"
@@ -4975,7 +5260,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "d1acdcac-9e28-5b92-ba6a-5f16c6b91364")
+		(uuid "db8e29b3-20a0-517e-afe4-e09c75fa0083")
 		(property "Reference" "C2"
 			(at 109.22 106.68 0)
 			(effects
@@ -4985,7 +5270,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u 25V"
+		(property "Value" "10u 50V"
 			(at 109.22 109.22 0)
 			(effects
 				(font
@@ -5030,7 +5315,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL31A106KAHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 106.68 107.95 0)
 			(effects
 				(font
@@ -5049,10 +5334,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b374574-5b1c-57d6-9189-a4400fb462a1")
+			(uuid "7b23fa44-7731-5bfc-b4ff-3f53d49e3633")
 		)
 		(pin "2"
-			(uuid "83d24c94-f80e-5708-9524-00be8cbbc445")
+			(uuid "2ffc3705-86d6-508a-babf-5e31806ec287")
 		)
 		(instances
 			(project "lasercard"
@@ -5071,7 +5356,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "db8e29b3-20a0-517e-afe4-e09c75fa0083")
+		(uuid "140af9a0-7694-58ad-8920-bb26aa9e2b07")
 		(property "Reference" "#PWR011"
 			(at 106.68 115.57 0)
 			(effects
@@ -5117,7 +5402,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7b23fa44-7731-5bfc-b4ff-3f53d49e3633")
+			(uuid "dbace572-6240-53c7-a73c-908974726505")
 		)
 		(instances
 			(project "lasercard"
@@ -5136,7 +5421,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2ffc3705-86d6-508a-babf-5e31806ec287")
+		(uuid "11952d3a-9fdb-5a28-8f58-51717ec6fdfb")
 		(property "Reference" "C3"
 			(at 119.38 106.68 0)
 			(effects
@@ -5210,10 +5495,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "140af9a0-7694-58ad-8920-bb26aa9e2b07")
+			(uuid "f0264492-2fbf-5ca9-89fe-3eefd5e9e19f")
 		)
 		(pin "2"
-			(uuid "dbace572-6240-53c7-a73c-908974726505")
+			(uuid "2598ea97-c200-5b3e-b806-b6dd5fe92e83")
 		)
 		(instances
 			(project "lasercard"
@@ -5232,7 +5517,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "11952d3a-9fdb-5a28-8f58-51717ec6fdfb")
+		(uuid "eab2db3d-2541-5bd4-820a-1b7d71aabec6")
 		(property "Reference" "#PWR012"
 			(at 116.84 115.57 0)
 			(effects
@@ -5278,7 +5563,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f0264492-2fbf-5ca9-89fe-3eefd5e9e19f")
+			(uuid "52b0fc76-1340-5b67-910d-d7f7521e32ea")
 		)
 		(instances
 			(project "lasercard"
@@ -5297,7 +5582,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "2598ea97-c200-5b3e-b806-b6dd5fe92e83")
+		(uuid "79e76fb1-bc1b-5c83-bebc-e33a5071003f")
 		(property "Reference" "#PWR013"
 			(at 137.16 115.57 0)
 			(effects
@@ -5343,7 +5628,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "eab2db3d-2541-5bd4-820a-1b7d71aabec6")
+			(uuid "24b1786a-8162-5541-97db-8032b2749bf4")
 		)
 		(instances
 			(project "lasercard"
@@ -5362,7 +5647,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "52b0fc76-1340-5b67-910d-d7f7521e32ea")
+		(uuid "c4f6ac4a-c6e6-5318-9ba1-e4f9546246dc")
 		(property "Reference" "L1"
 			(at 160.02 97.79 90)
 			(effects
@@ -5434,10 +5719,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "79e76fb1-bc1b-5c83-bebc-e33a5071003f")
+			(uuid "22693884-08a8-535e-a232-eef5ee846a95")
 		)
 		(pin "2"
-			(uuid "24b1786a-8162-5541-97db-8032b2749bf4")
+			(uuid "09277522-657b-508e-a17b-c6f801bd8b52")
 		)
 		(instances
 			(project "lasercard"
@@ -5456,7 +5741,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c4f6ac4a-c6e6-5318-9ba1-e4f9546246dc")
+		(uuid "f01cd95c-ddab-5b2a-a5e8-347967efb4cc")
 		(property "Reference" "C4"
 			(at 154.94 93.98 0)
 			(effects
@@ -5530,10 +5815,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "22693884-08a8-535e-a232-eef5ee846a95")
+			(uuid "082ac8ac-dd0d-5429-894e-f73bf9439a11")
 		)
 		(pin "2"
-			(uuid "09277522-657b-508e-a17b-c6f801bd8b52")
+			(uuid "4bcdac22-ca1d-56a4-8449-ec0cf8ddb6ec")
 		)
 		(instances
 			(project "lasercard"
@@ -5552,7 +5837,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f01cd95c-ddab-5b2a-a5e8-347967efb4cc")
+		(uuid "e4959e61-c016-58b7-9f6c-3e90cb64f382")
 		(property "Reference" "C5"
 			(at 177.8 106.68 0)
 			(effects
@@ -5626,10 +5911,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "082ac8ac-dd0d-5429-894e-f73bf9439a11")
+			(uuid "e104f85f-37b5-5bb2-a7af-51bfaea1425c")
 		)
 		(pin "2"
-			(uuid "4bcdac22-ca1d-56a4-8449-ec0cf8ddb6ec")
+			(uuid "5208a57c-1265-5e90-814b-764b6cb7dae4")
 		)
 		(instances
 			(project "lasercard"
@@ -5648,7 +5933,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "e4959e61-c016-58b7-9f6c-3e90cb64f382")
+		(uuid "0e30c78b-5cf6-5f44-a27d-24de31f0a7fb")
 		(property "Reference" "#PWR014"
 			(at 175.26 115.57 0)
 			(effects
@@ -5694,7 +5979,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e104f85f-37b5-5bb2-a7af-51bfaea1425c")
+			(uuid "abded8eb-a03d-51cb-8742-b1156003830f")
 		)
 		(instances
 			(project "lasercard"
@@ -5713,7 +5998,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5208a57c-1265-5e90-814b-764b6cb7dae4")
+		(uuid "8f1cffb8-9fd3-5ebf-b509-cba6ac787039")
 		(property "Reference" "C6"
 			(at 187.96 106.68 0)
 			(effects
@@ -5787,10 +6072,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0e30c78b-5cf6-5f44-a27d-24de31f0a7fb")
+			(uuid "5a0d94e7-b3b3-5dd9-b6fa-dc3a61fb7102")
 		)
 		(pin "2"
-			(uuid "abded8eb-a03d-51cb-8742-b1156003830f")
+			(uuid "d7812551-ba6a-5630-b980-f4c2d882a3d2")
 		)
 		(instances
 			(project "lasercard"
@@ -5809,7 +6094,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "8f1cffb8-9fd3-5ebf-b509-cba6ac787039")
+		(uuid "f76c7f66-f9eb-55b2-b0e4-7126ad3be28d")
 		(property "Reference" "#PWR015"
 			(at 185.42 115.57 0)
 			(effects
@@ -5855,7 +6140,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5a0d94e7-b3b3-5dd9-b6fa-dc3a61fb7102")
+			(uuid "829d93e5-d815-5a35-bea6-85918d35157d")
 		)
 		(instances
 			(project "lasercard"
@@ -5874,7 +6159,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "d7812551-ba6a-5630-b980-f4c2d882a3d2")
+		(uuid "7dacd1ec-3524-5634-98fa-40b7070154fb")
 		(property "Reference" "#PWR016"
 			(at 195.58 104.14 0)
 			(effects
@@ -5920,7 +6205,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f76c7f66-f9eb-55b2-b0e4-7126ad3be28d")
+			(uuid "a7d8514c-fbab-538c-9fe1-76ba0c694788")
 		)
 		(instances
 			(project "lasercard"
@@ -5939,7 +6224,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "829d93e5-d815-5a35-bea6-85918d35157d")
+		(uuid "4ff43abc-5fb2-5ed0-8852-16e92f688e99")
 		(property "Reference" "TP2"
 			(at 204.47 95.25 0)
 			(effects
@@ -5986,7 +6271,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7dacd1ec-3524-5634-98fa-40b7070154fb")
+			(uuid "14551467-32aa-592d-9287-8d52836a1b77")
 		)
 		(instances
 			(project "lasercard"
@@ -6005,7 +6290,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a7d8514c-fbab-538c-9fe1-76ba0c694788")
+		(uuid "fae1dc7b-5d23-565e-8899-10ae5590e0c2")
 		(property "Reference" "R3"
 			(at 213.36 106.68 0)
 			(effects
@@ -6079,10 +6364,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4ff43abc-5fb2-5ed0-8852-16e92f688e99")
+			(uuid "6063ac1b-5f31-5152-a09d-2bddecb6f806")
 		)
 		(pin "2"
-			(uuid "14551467-32aa-592d-9287-8d52836a1b77")
+			(uuid "57e95ac5-c55c-5f23-8ec1-9899f6b55dfa")
 		)
 		(instances
 			(project "lasercard"
@@ -6101,8 +6386,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "fae1dc7b-5d23-565e-8899-10ae5590e0c2")
-		(property "Reference" "D3"
+		(uuid "f3946ae1-0b4a-541b-b6f8-13e522f244b6")
+		(property "Reference" "D4"
 			(at 213.36 116.84 90)
 			(effects
 				(font
@@ -6175,15 +6460,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "6063ac1b-5f31-5152-a09d-2bddecb6f806")
+			(uuid "b0c4cf07-4c91-5f3b-a071-854da63b5579")
 		)
 		(pin "2"
-			(uuid "57e95ac5-c55c-5f23-8ec1-9899f6b55dfa")
+			(uuid "1b6df031-7482-5e4a-9cd4-3c13fc14ae93")
 		)
 		(instances
 			(project "lasercard"
 				(path "/7f767803-7d1d-533d-b6c5-6a4041d20570/02730867-38f9-5b4c-a908-2658fae51312"
-					(reference "D3")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -6197,7 +6482,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "f3946ae1-0b4a-541b-b6f8-13e522f244b6")
+		(uuid "ee9f0751-9fa6-5dfa-ae52-64163d9bbe51")
 		(property "Reference" "#PWR017"
 			(at 210.82 125.73 0)
 			(effects
@@ -6243,7 +6528,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0c4cf07-4c91-5f3b-a071-854da63b5579")
+			(uuid "9d54fdcd-063f-51e0-95b1-0dee9f5676c4")
 		)
 		(instances
 			(project "lasercard"
@@ -6262,7 +6547,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "1b6df031-7482-5e4a-9cd4-3c13fc14ae93")
+		(uuid "56fef0af-5163-581a-9963-be494b89ae97")
 		(property "Reference" "#PWR018"
 			(at 220.98 104.14 0)
 			(effects
@@ -6308,7 +6593,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ee9f0751-9fa6-5dfa-ae52-64163d9bbe51")
+			(uuid "e36fb277-c4b5-5bd5-bc6a-8a8da97f2c05")
 		)
 		(instances
 			(project "lasercard"
@@ -6327,7 +6612,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid "9d54fdcd-063f-51e0-95b1-0dee9f5676c4")
+		(uuid "5d1983c6-c8e0-542c-89d6-82b5769d270c")
 		(property "Reference" "J3"
 			(at 233.68 102.87 0)
 			(effects
@@ -6401,10 +6686,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "56fef0af-5163-581a-9963-be494b89ae97")
+			(uuid "51c6b231-534b-5317-a3bd-99afac3cc95f")
 		)
 		(pin "2"
-			(uuid "e36fb277-c4b5-5bd5-bc6a-8a8da97f2c05")
+			(uuid "2aab9031-f195-50d4-ae96-ba8768755719")
 		)
 		(instances
 			(project "lasercard"
@@ -6423,7 +6708,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "5d1983c6-c8e0-542c-89d6-82b5769d270c")
+		(uuid "46a3b661-c902-5498-897b-3f3f83a1a719")
 		(property "Reference" "#PWR019"
 			(at 226.06 115.57 0)
 			(effects
@@ -6469,7 +6754,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "51c6b231-534b-5317-a3bd-99afac3cc95f")
+			(uuid "6fb7faba-501c-55c9-b073-ca1bdc7f385d")
 		)
 		(instances
 			(project "lasercard"
@@ -6480,7 +6765,7 @@
 			)
 		)
 	)
-	(text "+3V3: 3.3 V, < 150 mA (MCU, RS422, pull-ups).\nAP63203: fixed 3.3 V output, FB tied to VOUT.\nL = 6.8 uH from the datasheet for 12 V to 3.3 V.\nLED: (3.3 V - 2 V) / 1k = 1.3 mA."
+	(text "+3V3: 3.3 V, < 150 mA (MCU, RS422, pull-ups).\nAP63203: fixed 3.3 V output, FB tied to VOUT.\nL = 6.8 uH (datasheet). Ripple 0.38 A at 24 V in: OK.\nLED: (3.3 V - 2 V) / 1k = 1.3 mA."
 		(exclude_from_sim no)
 		(at 101.6 124.46 0)
 		(effects
@@ -6489,7 +6774,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "2aab9031-f195-50d4-ae96-ba8768755719")
+		(uuid "53766035-6ef6-5b41-b24a-cd02b5e1a2c2")
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -6499,7 +6784,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "46a3b661-c902-5498-897b-3f3f83a1a719")
+		(uuid "2b746245-54ad-56c7-9b39-7fdcda2ab629")
 		(property "Reference" "#PWR020"
 			(at 101.6 154.94 0)
 			(effects
@@ -6545,7 +6830,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6fb7faba-501c-55c9-b073-ca1bdc7f385d")
+			(uuid "782cb1e5-4d41-562b-869f-98fdf5e8b4e9")
 		)
 		(instances
 			(project "lasercard"
@@ -6564,7 +6849,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "53766035-6ef6-5b41-b24a-cd02b5e1a2c2")
+		(uuid "df77e483-f55e-5a24-bba8-bde8f4261c0a")
 		(property "Reference" "FB1"
 			(at 111.76 148.59 90)
 			(effects
@@ -6636,10 +6921,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2b746245-54ad-56c7-9b39-7fdcda2ab629")
+			(uuid "43c66d62-5b5c-5728-99af-8591e5875e8c")
 		)
 		(pin "2"
-			(uuid "782cb1e5-4d41-562b-869f-98fdf5e8b4e9")
+			(uuid "87263335-644a-54e7-948f-24d90782a49a")
 		)
 		(instances
 			(project "lasercard"
@@ -6658,7 +6943,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "df77e483-f55e-5a24-bba8-bde8f4261c0a")
+		(uuid "1c887764-db88-53a6-9bc8-2b70eda665aa")
 		(property "Reference" "#PWR021"
 			(at 119.38 154.94 0)
 			(effects
@@ -6704,7 +6989,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "43c66d62-5b5c-5728-99af-8591e5875e8c")
+			(uuid "5f888749-5dd6-5eab-bfc0-eb1b0ee925e8")
 		)
 		(instances
 			(project "lasercard"
@@ -6723,7 +7008,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "87263335-644a-54e7-948f-24d90782a49a")
+		(uuid "1856bec0-0ee7-53a4-82d6-fc28de7a5934")
 		(property "Reference" "C7"
 			(at 129.54 157.48 0)
 			(effects
@@ -6797,10 +7082,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "1c887764-db88-53a6-9bc8-2b70eda665aa")
+			(uuid "8b6ac1f8-7c8d-52a2-a37f-7dfc2fe4e4e6")
 		)
 		(pin "2"
-			(uuid "5f888749-5dd6-5eab-bfc0-eb1b0ee925e8")
+			(uuid "060f4991-84c3-5a0a-9b0b-329c976ba388")
 		)
 		(instances
 			(project "lasercard"
@@ -6819,7 +7104,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "1856bec0-0ee7-53a4-82d6-fc28de7a5934")
+		(uuid "4751b3b7-4438-5895-9d32-c3a4fd8264a8")
 		(property "Reference" "#PWR022"
 			(at 127 166.37 0)
 			(effects
@@ -6865,7 +7150,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b6ac1f8-7c8d-52a2-a37f-7dfc2fe4e4e6")
+			(uuid "9802d8ed-d3d2-5066-b1d6-1bf61d2d9fca")
 		)
 		(instances
 			(project "lasercard"
@@ -6884,7 +7169,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "060f4991-84c3-5a0a-9b0b-329c976ba388")
+		(uuid "4b260d0b-9d60-552d-acb3-27d4d020ce1c")
 		(property "Reference" "C8"
 			(at 139.7 157.48 0)
 			(effects
@@ -6958,10 +7243,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4751b3b7-4438-5895-9d32-c3a4fd8264a8")
+			(uuid "fd2b0a59-787e-580b-838a-0b2dfdce894b")
 		)
 		(pin "2"
-			(uuid "9802d8ed-d3d2-5066-b1d6-1bf61d2d9fca")
+			(uuid "928e8bd4-8ea1-50e9-8fa8-7d9f706f50f8")
 		)
 		(instances
 			(project "lasercard"
@@ -6980,7 +7265,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "4b260d0b-9d60-552d-acb3-27d4d020ce1c")
+		(uuid "59fc52ec-6f04-5146-b3d0-e25b3be08677")
 		(property "Reference" "#PWR023"
 			(at 137.16 166.37 0)
 			(effects
@@ -7026,7 +7311,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fd2b0a59-787e-580b-838a-0b2dfdce894b")
+			(uuid "01d2d9a8-ff1a-510a-9d28-6798576ba906")
 		)
 		(instances
 			(project "lasercard"
@@ -7045,7 +7330,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "928e8bd4-8ea1-50e9-8fa8-7d9f706f50f8")
+		(uuid "29f0f0ca-fd4f-503f-a6d4-45b1b286eb23")
 		(property "Reference" "TP3"
 			(at 146.05 146.05 0)
 			(effects
@@ -7092,7 +7377,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "59fc52ec-6f04-5146-b3d0-e25b3be08677")
+			(uuid "61991c0b-909b-5b4d-b028-5f0fb18e05fc")
 		)
 		(instances
 			(project "lasercard"
@@ -7111,7 +7396,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "01d2d9a8-ff1a-510a-9d28-6798576ba906")
+		(uuid "e5ba03a1-b4c8-5b26-b37c-b19b0673d28a")
 		(property "Reference" "#PWR024"
 			(at 162.56 154.94 0)
 			(effects
@@ -7157,7 +7442,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "29f0f0ca-fd4f-503f-a6d4-45b1b286eb23")
+			(uuid "cf33109c-6f69-5017-8ffb-819cfe2cb5ea")
 		)
 		(instances
 			(project "lasercard"
@@ -7177,7 +7462,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "61991c0b-909b-5b4d-b028-5f0fb18e05fc")
+		(uuid "e808ee42-7908-5788-9d7a-1febd8e15fed")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -7187,7 +7472,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "e5ba03a1-b4c8-5b26-b37c-b19b0673d28a")
+		(uuid "284cda2f-9b1f-5b37-ba4f-e3d188f789ac")
 		(property "Reference" "TP4"
 			(at 26.67 146.05 0)
 			(effects
@@ -7234,7 +7519,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cf33109c-6f69-5017-8ffb-819cfe2cb5ea")
+			(uuid "56aaba01-597c-5b89-a511-0d2365fab7ba")
 		)
 		(instances
 			(project "lasercard"
@@ -7253,7 +7538,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "e808ee42-7908-5788-9d7a-1febd8e15fed")
+		(uuid "b8144f8a-4e08-58b5-9274-be0820e58609")
 		(property "Reference" "#PWR025"
 			(at 25.4 156.21 0)
 			(effects
@@ -7299,7 +7584,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "284cda2f-9b1f-5b37-ba4f-e3d188f789ac")
+			(uuid "c560a4b7-18f3-59a9-bac4-1f4d76712d2b")
 		)
 		(instances
 			(project "lasercard"
@@ -7318,7 +7603,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "56aaba01-597c-5b89-a511-0d2365fab7ba")
+		(uuid "89dd6e0b-bb43-5cab-89fd-3fd3d59b336a")
 		(property "Reference" "TP5"
 			(at 34.29 146.05 0)
 			(effects
@@ -7365,7 +7650,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b8144f8a-4e08-58b5-9274-be0820e58609")
+			(uuid "cbc9b55b-e228-50cb-aabd-7de81ca9a781")
 		)
 		(instances
 			(project "lasercard"
@@ -7384,7 +7669,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "c560a4b7-18f3-59a9-bac4-1f4d76712d2b")
+		(uuid "efd26f93-7b88-5656-bf53-77f1a6f75463")
 		(property "Reference" "#PWR026"
 			(at 33.02 156.21 0)
 			(effects
@@ -7430,7 +7715,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "89dd6e0b-bb43-5cab-89fd-3fd3d59b336a")
+			(uuid "19dede8f-6a7c-55fe-b289-e17f1aa310ca")
 		)
 		(instances
 			(project "lasercard"
@@ -7449,7 +7734,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "cbc9b55b-e228-50cb-aabd-7de81ca9a781")
+		(uuid "6027542e-ae5c-5326-a1ff-a9d131daed30")
 		(property "Reference" "TP6"
 			(at 41.91 146.05 0)
 			(effects
@@ -7496,7 +7781,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "efd26f93-7b88-5656-bf53-77f1a6f75463")
+			(uuid "6fd70923-75c3-5019-93f5-aa63f6ebc45d")
 		)
 		(instances
 			(project "lasercard"
@@ -7515,7 +7800,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "19dede8f-6a7c-55fe-b289-e17f1aa310ca")
+		(uuid "11400cf7-29e8-59ce-8625-7eec9b19e703")
 		(property "Reference" "#PWR027"
 			(at 40.64 156.21 0)
 			(effects
@@ -7561,7 +7846,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6027542e-ae5c-5326-a1ff-a9d131daed30")
+			(uuid "ea6ab2d2-a6d8-5172-b5fb-e4faf42f0865")
 		)
 		(instances
 			(project "lasercard"
@@ -7580,7 +7865,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid "6fd70923-75c3-5019-93f5-aa63f6ebc45d")
+		(uuid "e6baa7d7-36c9-5abf-b3f2-6e382630e74d")
 		(property "Reference" "TP7"
 			(at 52.07 146.05 0)
 			(effects
@@ -7654,7 +7939,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "11400cf7-29e8-59ce-8625-7eec9b19e703")
+			(uuid "723dcc0e-4976-57da-917e-4de8fbb85990")
 		)
 		(instances
 			(project "lasercard"
@@ -7673,7 +7958,7 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "ea6ab2d2-a6d8-5172-b5fb-e4faf42f0865")
+		(uuid "c089d37f-a152-5bd4-aa3b-8cde96849fb9")
 		(property "Reference" "#PWR028"
 			(at 50.8 156.21 0)
 			(effects
@@ -7719,7 +8004,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6baa7d7-36c9-5abf-b3f2-6e382630e74d")
+			(uuid "3f47bb77-3064-50f9-af4c-c738a3970fed")
 		)
 		(instances
 			(project "lasercard"
@@ -7739,7 +8024,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "723dcc0e-4976-57da-917e-4de8fbb85990")
+		(uuid "95db0984-8684-5fcd-9c0f-b02ac53dcb82")
 	)
 	(embedded_fonts no)
 )
