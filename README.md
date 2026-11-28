@@ -1,49 +1,28 @@
+# Lasercard: USB interface for the Micro-Epsilon optoNCDT 1700 laser
 
-I want a USB interface for the optoNCDC 1700 laser.
-* The male connector will be a bunch of holes with vertical posts, as a cheap PCB option.
-* An STM32 will be used for ADC and USB connection (CDC-ACM). The ADC should have 12 bits
-and have a DMA peripheral and compatible with audio rate (48kHz).
-* Board powered by standard 12V barrel jack connector
-* DCDC to make the 3V3 for STM32 from 12V. Preferably a buck, the drop is high for LDO. Coil filter for the 3V3ANA.
-* STM will have a STLink connector for SWD.
-* Depending on the STM32 chosen, plan for a probe-less way to flash, preferably through UART.
-Make a BOOT0 button and add a CP1202 UART-USB and another USB connector if necessary.
-* Cheap USB-C connectors
-* LED for power on 12V and 3V3 lines
-* Laser pin 5 connected to 12V
-* Laser pin 6 and 16 connected to GND
-* Laser pin 8 (SO1 / Error) connected to (interrupt) GPIO with a 3V3 pull-up (pulled down when error)
-* Same with the pin 7, pull-up to GND then GPIO
-* Laser pin 9 is on/off, use a Mosfet so an STM32 GPIO sets it to GND to start the laser.
-Add an open jumper in parallel to force it on.
-* Laser pin 13 is measurement. We want 2 options.
-  * Default option is 0-20mA. First it goes through a closed jumper. Then it goes through a one-time
-32mA fuse in case we set it to 10V. Then it has a 150R to GND to make it a voltage. Then a second
-closed jumper.
-  * Second option (with 2 open jumpers): 0-10V. It goes through a resistor divider bridge.
-  * After the second jumper set,p put 2 schottky diodes to clamp to 0-3V3.
-  * Then go to STM32 ADC.
-* I want an option to interact with differential, full duplex RS422. Use 120ohms termination.
-Voltage levels are undetermined. Connect them to a set of STM32 UART pins (not the main debug ones)
-via open jumpers.
+Draft project for an interface board to plug a Micro-Epsilon laser through USB.
 
-Fuse F1 (32mA) suggestions
-* If the sensor is set to 10V by mistake, 150R draws 10V / 150R = 66mA and dissipates 0.67W.
-The fuse must blow below that, and the 150R must survive until it does.
-* There is no 32mA SMD fuse on the market that we could find. SMD thin-film fuses stop
-at 125mA (Littelfuse 466, 1206) or 375mA (Littelfuse 467, Eaton TR/0603FA, 0603).
-Those never blow at 66mA, so they protect nothing here.
-* Option A (keeps the one-time fuse): Littelfuse 0217.032, 32mA fast-acting 5x20mm, in 2 PCB
-fuse clips. THT, hand soldered, about 25 x 8mm of board.
-* Option B (CHOSEN, no fuse): F1 removed. The 150R is a 2512 1W (Yageo RC2512FK-7W150RL, LCSC C5721133),
-0.67W in 10V mode is within rating. The two closed jumpers stay. No 0.1% 150R 2512 was found,
-so it is 1%: calibrate the gain in firmware.
-* Option C: a PTC instead of the fuse. Not recommended: the smallest hold currents (~50mA)
-are too close to 20mA nominal.
+Disclaimer: still a draft, not routed, not verified, not produced, tread this project with
+caution.
+
+The original laser manufacturer provides off-the-shelf interfaces solutions, such as IF2008.
+
+## Concept
+
+* The male connector will just be a bunch of vertical posts instead of a proper connecter.
+Hackish, but the real connector is really expensive.
+* We use an STM32 for its 12-bit ADC and USB, which will probably be CDC-ACM. ADC have DMA
+peripherals and allow to reach audio rates (48kHz) since this will measure speaker membrane
+displacements.
+* We mostly use the laser analog behaviour. Switching output 1 and 2 are cabled to GPIOs.
+* We try to design a full duplex differential RS422
+communication too, but it’s more like an experimental feature.
+* Everything is powered from one 12V power jack.
+* Default behaviour is 0-20mA for the analog line. We try to make it survive in case the user
+switches to 0-10V while current mode is selected. We also provide a 0-10V option.
 
 Manufacturing
-* Probably JLCPCB, PCBa (with assembly), 4 layers. Keep the board quite small. Add Mounting holes.
-* Find components cheap and available.
+* Probably JLCPCB, PCBa (with assembly), 4 layers
 
 Cost estimate (2026-11-28, from search snapshots of LCSC/JLC pages, not live prices)
 
@@ -92,8 +71,6 @@ Connector 14 pins
 * No poka-yoke, everything evely spaced (mark pin 1 really nicely)
 * Numbering: pin 1 outside ring, top one slightly on the left. Then counterclockwise up to 10.
 Starting again with 11 on the top of the inside ring, then counterclockwise to 14.
-
-
 
 Memory estimates for Zephyr CDC ACM + DAC on STM32F7 (TODO: more precise estimates with DAC and
 STM32F0)
