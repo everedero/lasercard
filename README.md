@@ -27,6 +27,47 @@ closed jumper.
 Voltage levels are undetermined. Connect them to a set of STM32 UART pins (not the main debug ones)
 via open jumpers.
 
+Fuse F1 (32mA) suggestions
+* If the sensor is set to 10V by mistake, 150R draws 10V / 150R = 66mA and dissipates 0.67W.
+The fuse must blow below that, and the 150R must survive until it does.
+* There is no 32mA SMD fuse on the market that we could find. SMD thin-film fuses stop
+at 125mA (Littelfuse 466, 1206) or 375mA (Littelfuse 467, Eaton TR/0603FA, 0603).
+Those never blow at 66mA, so they protect nothing here.
+* Option A (keeps the one-time fuse): Littelfuse 0217.032, 32mA fast-acting 5x20mm, in 2 PCB
+fuse clips. THT, hand soldered, about 25 x 8mm of board.
+* Option B (CHOSEN, no fuse): F1 removed. The 150R is a 2512 1W (Yageo RC2512FK-07150RL),
+0.67W in 10V mode is within rating. The two closed jumpers stay. No 0.1% 150R 2512 was found,
+so it is 1%: calibrate the gain in firmware.
+* Option C: a PTC instead of the fuse. Not recommended: the smallest hold currents (~50mA)
+are too close to 20mA nominal.
+
 Manufacturing
 * Probably JLCPCB, PCBa (with assembly), 4 layers. Keep the board quite small. Add Mounting holes.
 * Find components cheap and available.
+
+Connector 14 pins
+* Contact borehole 0.6mm diameter
+* 4 holes in the 1st row, 10 in the second row
+* Angle separation: 10 x 36 degrees (second row)
+* First row diameter (center of holes): 2.65mm
+* Second row diameter (center of holes): 6.52mm diameters
+* No poka-yoke, everything evely spaced (mark pin 1 really nicely)
+* Numbering: pin 1 outside ring, top one slightly on the left. Then counterclockwise up to 10.
+Starting again with 11 on the top of the inside ring, then counterclockwise to 14.
+
+
+
+Memory estimates for Zephyr CDC ACM + DAC on STM32F7 (TODO: more precise estimates with DAC and
+STM32F0)
+```
+┌──────────────────────────────┬───────────────────────────┬──────────────────────────┐
+│     fahv3 / dac_loopback     │           Flash           │           RAM            │
+├──────────────────────────────┼───────────────────────────┼──────────────────────────┤
+│ Without USB (current sample) │ 52,272 B (79.8% of 64 KB) │ 14,080 B                 │
+├──────────────────────────────┼───────────────────────────┼──────────────────────────┤
+│ DAC + CDC ACM                │ 85,652 B (134% of 64 KB)  │ 25,539 B (13% of 192 KB) │
+├──────────────────────────────┼───────────────────────────┼──────────────────────────┤
+│ Increase                     │ +33.4 KB                  │ +11.5 KB                 │
+└──────────────────────────────┴───────────────────────────┴──────────────────────────┘
+```
+Verify the chosen STM32 has enough flash and RAM.
