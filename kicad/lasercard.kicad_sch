@@ -629,6 +629,16 @@
 				(justify left top)
 			)
 		)
+		(pin "LASER_SYNC" input
+			(at 132.08 55.88 180)
+			(uuid "6c8c8d59-fe07-4903-8bd7-27e7cd9c82b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "LASER_MEAS" input
 			(at 132.08 35.56 180)
 			(uuid "d92ee5e3-c3c1-5baa-b26a-1e11581a46b3")
@@ -841,7 +851,7 @@
 	)
 	(sheet
 		(at 30.48 30.48)
-		(size 45.72 45.72)
+		(size 45.72 50.8)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -865,12 +875,22 @@
 			)
 		)
 		(property "Sheetfile" "laser.kicad_sch"
-			(at 30.48 76.7846 0)
+			(at 30.48 81.8646 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "LASER_SYNC" output
+			(at 76.2 76.2 0)
+			(uuid "3f49a0aa-e34b-4abc-a548-23e3363866b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(pin "LASER_MEAS" output
@@ -1602,6 +1622,48 @@
 		(path "/"
 			(page "1")
 		)
+	)
+	(wire
+		(pts
+			(xy 76.2 76.2)
+			(xy 81.28 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cee24cd9-f77c-4b12-9328-f8e686be1543")
+	)
+	(label "LASER_SYNC"
+		(at 81.28 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "65df6603-a032-4df5-ac9c-e8e61ba80450")
+	)
+	(wire
+		(pts
+			(xy 127 55.88)
+			(xy 132.08 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d90fbb5-a3f3-4444-9f68-1efa501d4bc5")
+	)
+	(label "LASER_SYNC"
+		(at 127 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "07ac24e8-f640-4834-be96-eefa3df1ec19")
 	)
 	(embedded_fonts no)
 )

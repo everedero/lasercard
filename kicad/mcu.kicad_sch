@@ -5102,10 +5102,6 @@
 		(uuid "404a2b16-df2c-5af8-82b5-fcc7b6837514")
 	)
 	(no_connect
-		(at 167.64 134.62)
-		(uuid "2a2938d7-4d10-5ec3-8e70-3e8bdc654c12")
-	)
-	(no_connect
 		(at 167.64 137.16)
 		(uuid "65efd4b0-b40c-5401-bb2e-1362cf8d5496")
 	)
@@ -6614,6 +6610,28 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 167.64 134.62)
+			(xy 172.72 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da72febf-75ac-4595-80d4-09792c162bdf")
+	)
+	(hierarchical_label "LASER_SYNC"
+		(shape input)
+		(at 172.72 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e08bbba9-b527-4372-a14d-7e4b0907630e")
 	)
 	(embedded_fonts no)
 )
