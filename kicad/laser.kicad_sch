@@ -12,7 +12,7 @@
 		(comment 1 "USB interface for optoNCDT 1700")
 	)
 	(lib_symbols
-		(symbol "eve_lib:SN65LVDS2DBV"
+		(symbol "lasercard_lib:SN65LVDS2DBV"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1847,7 +1847,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "eve_lib:Jumper_Bridged_SMD"
+		(symbol "lasercard_lib:Jumper_Bridged_SMD"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2667,7 +2667,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "eve_lib:TestPoint_2Pole_ShortGround"
+		(symbol "lasercard_lib:TestPoint_2Pole_ShortGround"
 			(pin_names
 				(offset 0.762)
 				(hide yes)
@@ -5179,7 +5179,7 @@
 		(uuid "8486b462-877c-535d-811c-b2b679c17dd4")
 	)
 	(symbol
-		(lib_id "eve_lib:Jumper_Bridged_SMD")
+		(lib_id "lasercard_lib:Jumper_Bridged_SMD")
 		(at 43.18 160.02 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5407,7 +5407,7 @@
 		)
 	)
 	(symbol
-		(lib_id "eve_lib:Jumper_Bridged_SMD")
+		(lib_id "lasercard_lib:Jumper_Bridged_SMD")
 		(at 83.82 160.02 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6462,7 +6462,7 @@
 		)
 	)
 	(symbol
-		(lib_id "eve_lib:TestPoint_2Pole_ShortGround")
+		(lib_id "lasercard_lib:TestPoint_2Pole_ShortGround")
 		(at 142.24 160.02 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6528,7 +6528,7 @@
 		)
 	)
 	(symbol
-		(lib_id "eve_lib:TestPoint_2Pole_ShortGround")
+		(lib_id "lasercard_lib:TestPoint_2Pole_ShortGround")
 		(at 149.86 170.18 0)
 		(unit 2)
 		(exclude_from_sim no)
@@ -6723,7 +6723,7 @@
 		(uuid "cbea0a49-60cc-4ed6-b2be-faa9ab70ccd8")
 	)
 	(symbol
-		(lib_id "eve_lib:SN65LVDS2DBV")
+		(lib_id "lasercard_lib:SN65LVDS2DBV")
 		(at 99.06 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
