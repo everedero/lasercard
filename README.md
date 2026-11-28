@@ -35,7 +35,7 @@ at 125mA (Littelfuse 466, 1206) or 375mA (Littelfuse 467, Eaton TR/0603FA, 0603)
 Those never blow at 66mA, so they protect nothing here.
 * Option A (keeps the one-time fuse): Littelfuse 0217.032, 32mA fast-acting 5x20mm, in 2 PCB
 fuse clips. THT, hand soldered, about 25 x 8mm of board.
-* Option B (CHOSEN, no fuse): F1 removed. The 150R is a 2512 1W (Yageo RC2512FK-07150RL),
+* Option B (CHOSEN, no fuse): F1 removed. The 150R is a 2512 1W (Yageo RC2512FK-7W150RL, LCSC C5721133),
 0.67W in 10V mode is within rating. The two closed jumpers stay. No 0.1% 150R 2512 was found,
 so it is 1%: calibrate the gain in firmware.
 * Option C: a PTC instead of the fuse. Not recommended: the smallest hold currents (~50mA)
@@ -44,6 +44,44 @@ are too close to 20mA nominal.
 Manufacturing
 * Probably JLCPCB, PCBa (with assembly), 4 layers. Keep the board quite small. Add Mounting holes.
 * Find components cheap and available.
+
+Cost estimate (2026-11-28, from search snapshots of LCSC/JLC pages, not live prices)
+
+JLC assembles only the parts without DNP. Hand-soldered parts are DNP in the schematic: barrel jack J1,
+laser posts J7, SWD header J4, FORCE_ON header JP1, GND clip TP7 (plus the NE EXT_12V/EXT_3V3 headers).
+BOMs: `lasercard/lasercard_bom.csv` (all parts, DNP column) and `lasercard/lasercard_bom_jlc.csv`
+(JLC format, DNP excluded).
+
+Parts per board (LCSC, small quantity)
+
+| Part | Unit price | Note |
+|---|---|---|
+| STM32F072CBT6 (C81720) | ~$2.40 | extended |
+| MAX3490EESA+T (C23404) | ~$2.08 | extended; SP3490 is a cheaper pin-compatible candidate (check datasheet) |
+| AP63203WU-7 (C780769) | ~$0.80-1.20 | extended |
+| CH340C (C84681) | ~$0.50 | replaces CP2102N (~$2.50) |
+| HRO TYPE-C-31-M-12 x2 (C165948) | ~$0.17 each | |
+| ESD, MOSFETs, diodes, LEDs, inductor, ferrite, BOOT0 button | ~$1.00 | |
+| ~45 passives | ~$0.40 | 0.1% and 2512 parts cost a bit more |
+| **JLC-assembled total** | **~$7.5-8** | the 3 big chips are ~70% |
+| Hand-soldered: PJ-102AH (C3096093), 14 posts, SWD header, 1x02 header + shunt, Keystone 5001 | ~$2-2.5 | posts price is a guess |
+
+JLCPCB, 64x64mm, 4 layers, 5 boards
+
+| Item | Cost |
+|---|---|
+| Bare boards | ~$2 with the 4-layer coupon (<=100x100mm), otherwise ~$7-10 |
+| Assembly setup + stencil | ~$8 + $1.50 |
+| Extended-part fees | ~$3 per unique non-basic part, ~10-12 lines: **~$30-36** (biggest cost) |
+| SMD soldering | ~230 joints x $0.0017 = ~$0.40 per board |
+| Hand soldering by JLC | $0 (done at home) |
+| Parts | 5 x ~$8 = ~$40 |
+| **Total** | **~$85-100** for 5 boards, plus ~$15-25 shipping/VAT, plus ~$11 of hand-soldered parts |
+
+Laser posts (J7): no catalog part found that is confirmed to mate with ODU 0.6mm contacts.
+Candidate: Promax machined PCB pin, D0.60 +/-0.02mm, offered for 0.80mm holes (matches the footprint
+drill). Mill-Max 3128/3320 pins mount in 0.61mm holes and have 0.51mm tails, so they would need a smaller
+drill. Ask for a sample and test the fit in the cable connector before ordering in quantity.
 
 Connector 14 pins
 * Contact borehole 0.6mm diameter
