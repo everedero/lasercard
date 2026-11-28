@@ -68,7 +68,7 @@ JLCPCB, 64x64mm, 4 layers, 5 boards
 |---|---|
 | Bare boards | ~$2 with the 4-layer coupon (<=100x100mm), otherwise ~$7-10 |
 | Assembly setup + stencil | ~$8 + $1.50 |
-| Extended-part fees | ~$3 per unique non-basic part, ~10-12 lines: **~$30-36** (biggest cost) |
+| Extended-part fees | ~$3 per unique non-basic part, on 10-12 lines: ~$30-36 (biggest cost) |
 | SMD soldering | ~230 joints x $0.0017 = ~$0.40 per board |
 | Hand soldering by JLC | $0 (done at home) |
 | Parts | 5 x ~$8 = ~$40 |
