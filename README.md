@@ -61,6 +61,19 @@ Parts per board (LCSC, small quantity)
 | **JLC-assembled total** | **~$7.5-8** | the 3 big chips are ~70% |
 | Hand-soldered: PJ-102AH (C3096093), 14 posts, SWD header, 1x02 header + shunt, Keystone 5001 | ~$2-2.5 | posts price is a guess |
 
+### Adapter board BOM
+
+| Ref | Part | LCSC | ~Price |
+|---|---|---|---|
+| J2 | CUI PJ-102AH 2.1 mm DC jack | C3096093 | $1.09 |
+| J3 | CUI SJ1-3523N 3.5 mm jack | C20182914 | $1.46 |
+| R20 | 150R 2W metal film | C601003 | $0.04 |
+| R21 | 23.2k 1% 1/4W | C1364512 | $0.02 |
+| R22 | 10k 1% 1/4W | C3565480 | $0.02 |
+| R23 | 1k 1% 1/4W | C172978 | $0.02 |
+
+The posts will be made of a 0.6mm thick wire.
+
 ### PCB and assembly
 
 JLCPCB, 64x64mm, 4 layers, 5 boards
