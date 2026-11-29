@@ -498,7 +498,7 @@
   "net_settings": {
     "classes": [
       {
-        "bus_width": 16,
+        "bus_width": 6,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -510,10 +510,9 @@
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 10
+        "wire_width": 6
       },
       {
-        "bus_width": 16,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -524,8 +523,7 @@
         "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
-        "via_drill": 0.3,
-        "wire_width": 10
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -707,7 +705,7 @@
   "sheets": [
     [
       "7f767803-7d1d-533d-b6c5-6a4041d20570",
-      "lasercard"
+      "adapter"
     ]
   ],
   "text_variables": {},
