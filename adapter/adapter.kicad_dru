@@ -3,3 +3,7 @@
 (rule "POWER track width"
 	(condition "A.NetClass == 'POWER'")
 	(constraint track_width (min 0.25mm)))
+
+# Small THT pads in the GND pour: 1 spoke per layer is enough (pads are poured on both layers)
+(rule "GND thermal spokes"
+	(constraint min_resolved_spokes 1))

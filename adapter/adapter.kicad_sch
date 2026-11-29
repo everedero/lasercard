@@ -2093,7 +2093,7 @@
 		)
 		(uuid "5cc8da6d-c3d5-409d-8a0a-8efe58f89c3a")
 	)
-	(text "0-20 mA (default, JP1+JP2 closed):\n150R: 20 mA = 3.0 V, 4 mA = 0.6 V.\nNo fuse: 2512 1 W survives 10 V mode (0.67 W).\n1 % part: calibrate the gain in firmware."
+	(text "0-20 mA (default, JP1+JP2 closed):\n150R: 20 mA = 3.0 V, 4 mA = 0.6 V.\nNo fuse: 2 W axial survives 10 V mode (0.67 W).\n1 % part: calibrate the gain in firmware."
 		(exclude_from_sim no)
 		(at 52.07 125.73 0)
 		(effects
@@ -2170,7 +2170,7 @@
 		)
 		(uuid "c735629f-25ac-4319-8e00-e5ccaf503dd5")
 	)
-	(text "0-10 V option: cut JP1+JP2, close JP3+JP4.\n23.2k / 10k 0.1 %: 10 V = 3.01 V."
+	(text "0-10 V option: cut JP1+JP2, close JP3+JP4.\n23.2k / 10k 1 %: 10 V = 3.01 V, calibrate in firmware."
 		(exclude_from_sim no)
 		(at 52.07 72.39 0)
 		(effects
@@ -3186,7 +3186,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 119.38 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -3219,7 +3219,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" "Yageo"
 			(at 119.38 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -3230,7 +3230,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "MFR-25FTE52-1K"
 			(at 119.38 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -3241,7 +3241,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C172978"
 			(at 119.38 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -3458,7 +3458,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3502,7 +3502,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0710KL"
+		(property "MPN" "MFR-25FTF52-10K"
 			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3513,7 +3513,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C95204"
+		(property "LCSC" "C3565480"
 			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3922,7 +3922,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "55f74f24-7e97-4e06-a7c0-d8d57f3f1975")
 		(property "Reference" "J1"
 			(at 149.86 107.9499 0)
@@ -4016,7 +4016,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "150R 1W"
+		(property "Value" "150R 2W"
 			(at 78.74 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4027,7 +4027,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical"
 			(at 76.2 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4060,7 +4060,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "VO"
 			(at 76.2 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4071,7 +4071,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC2512FK-7W150RL"
+		(property "MPN" "MF2WS-150Ω±1%-6T63"
 			(at 76.2 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4082,7 +4082,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5721133"
+		(property "LCSC" "C601003"
 			(at 76.2 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4374,7 +4374,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 73.66 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -4407,7 +4407,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "Manufacturer" "Yageo"
 			(at 73.66 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -4418,7 +4418,7 @@
 				)
 			)
 		)
-		(property "MPN" "TD03G2322BT"
+		(property "MPN" "MFR-25FBF52-23K2"
 			(at 73.66 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -4429,7 +4429,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C667073"
+		(property "LCSC" "C1364512"
 			(at 73.66 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -4541,7 +4541,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "c5342e83-388d-4d4c-b625-520d6203f797")
 		(property "Reference" "J2"
 			(at 134.62 25.4 0)
@@ -4826,7 +4826,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AudioJack2"
+		(property "Value" "SJ1-3523N"
 			(at 173.99 109.8549 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4837,7 +4837,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_PJ320D_Horizontal"
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3523N_Horizontal"
 			(at 168.91 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -4860,6 +4860,39 @@
 			)
 		)
 		(property "Description" "Audio Jack, 2 Poles (Mono / TS)"
+			(at 168.91 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CUI Devices"
+			(at 168.91 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SJ1-3523N"
+			(at 168.91 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20182914"
 			(at 168.91 107.95 0)
 			(hide yes)
 			(show_name no)
