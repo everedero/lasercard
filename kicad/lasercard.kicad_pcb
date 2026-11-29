@@ -192,12 +192,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/d1ebc6fd-6409-5625-8edf-a43e2bacd024")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -389,12 +383,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/0cee04d8-a472-58b4-8d7d-64e0389f7fc5")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -586,12 +574,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/13b0ff86-1ec3-5137-a2eb-287cd47a2082")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -783,12 +765,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/07cedcdb-b792-50a8-b26e-703cf2b512f1")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -980,12 +956,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/c4f6ac4a-c6e6-5318-9ba1-e4f9546246dc")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1288,12 +1258,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/aa4f68d3-f053-5a48-a389-c1fee734d115")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1477,12 +1441,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/e6baa7d7-36c9-5abf-b3f2-6e382630e74d")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1669,12 +1627,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/817d2fa0-8328-5fc1-951e-c9207af6a1cb")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1827,12 +1779,6 @@
 		(path "/876a22da-9bdc-5784-8af8-fbfd0632d75c")
 		(sheetname "/")
 		(sheetfile "lasercard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2083,12 +2029,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/81f64d84-eed2-57a8-9e6b-26b2ed846f67")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2280,12 +2220,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/e0c6812a-2568-5684-8fe0-8978d2d50d58")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2476,12 +2410,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/e76176a0-b4eb-42d0-a267-509d66e8a022")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "4" "1" "2" "5")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2878,12 +2806,6 @@
 		(path "/d55b4ce9-3b50-5c10-a7f2-5c284e199bc3")
 		(sheetname "/")
 		(sheetfile "lasercard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3134,12 +3056,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/c7883e62-e000-4c97-9f31-2afd3076fcdf")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3331,12 +3247,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/155b1e24-e6be-5c40-b617-5ef4e1517c6f")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3528,12 +3438,6 @@
 		(path "/782e3e8a-87a4-59d0-bf21-10e89bbad067/db596fc3-593a-59c9-a420-62b8ac55d8bc")
 		(sheetname "/rs422/")
 		(sheetfile "rs422.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "3" "1" "4" "8" "7" "6" "5")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3902,12 +3806,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/32f740a3-5bd5-5393-80ba-d6dab8cc476c")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(zone_connect 1)
 		(attr exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -4225,12 +4123,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/8099bf6f-1e55-51fe-9e86-cf1f5a7488f7")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4422,12 +4314,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/561e5b6c-9f89-525b-b65d-bd06ed9ed68c")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4619,12 +4505,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/64e49338-ae16-59c3-bdd3-a667fe56394c")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4802,12 +4682,6 @@
 		(property ki_fp_filters "R_*")
 		(sheetname "/rs422/")
 		(sheetfile "rs422.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4999,12 +4873,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/11952d3a-9fdb-5a28-8f58-51717ec6fdfb")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5196,12 +5064,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/06672714-25d8-5f52-9dcf-2306fced9935")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5393,12 +5255,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/8f1cffb8-9fd3-5ebf-b509-cba6ac787039")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5590,12 +5446,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/95e645a3-6352-5d62-933a-df13ddf1db1d")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5779,12 +5629,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/721b636c-3219-5cfe-9183-dc94d075023e")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6106,12 +5950,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/4cc79c30-03c6-5041-bb12-96af2ad924dd")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6289,12 +6127,6 @@
 		(property ki_fp_filters "C_*")
 		(sheetname "/rs422/")
 		(sheetfile "rs422.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6486,12 +6318,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/f01cd95c-ddab-5b2a-a5e8-347967efb4cc")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6674,12 +6500,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/27808542-ca6b-5078-a2b6-a2a0b5c42404")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7175,12 +6995,6 @@
 		(path "/2777e54b-0525-55ea-8ef0-e1b1c1deba92")
 		(sheetname "/")
 		(sheetfile "lasercard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -7423,12 +7237,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/12a50c80-5483-5c1b-af43-ad4d225e8bc7")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7736,12 +7544,6 @@
 		(property ki_fp_filters "PinHeader?2x05?P1.27mm*")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "7" "9" "1" "3" "5" "10" "4" "2" "6" "8")
-			)
-		)
 		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8126,14 +7928,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/740979d8-a8eb-58bb-851d-9451089ee732")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "SH" "B1" "B12" "A1" "A12" "A9" "B4" "B9" "A4" "A5" "B5" "A7" "B7"
-					"A6" "B6" "A8" "B8"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8617,12 +8411,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/9dcfab41-0415-519b-a007-500685c2713c")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8814,12 +8602,6 @@
 		(path "/782e3e8a-87a4-59d0-bf21-10e89bbad067/810b121d-07aa-53e2-b55c-e8209b14b517")
 		(sheetname "/rs422/")
 		(sheetfile "rs422.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8964,12 +8746,6 @@
 		(path "/782e3e8a-87a4-59d0-bf21-10e89bbad067/a78ad250-f1d2-56bf-95c4-ce93c28e466b")
 		(sheetname "/rs422/")
 		(sheetfile "rs422.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(zone_connect 1)
 		(attr exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -9278,12 +9054,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/728e2a32-7d91-5d81-9d2c-0f9a2b0764eb")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9831,12 +9601,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/b3354b89-1322-51a9-953f-ee97bd4a02f0")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10111,12 +9875,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/4b260d0b-9d60-552d-acb3-27d4d020ce1c")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10308,12 +10066,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/44449510-7540-5e4b-a0ec-a24ed774c994")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10491,12 +10243,6 @@
 		(property ki_fp_filters "*Fuse*")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10688,12 +10434,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/c545875c-2a40-5c87-bf30-08abbbaf8d86")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11109,12 +10849,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/2f323501-60e9-5226-82d1-c902ebab445e")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11306,12 +11040,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/18456c0f-725c-51bd-b58a-75e036ae98ac")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11503,12 +11231,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/00d53cf1-57b0-5fb4-9c51-f180e4701bbf")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11700,12 +11422,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/29435257-51c0-58f6-b3c2-3b1c3c89f78f")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11850,12 +11566,6 @@
 		(path "/782e3e8a-87a4-59d0-bf21-10e89bbad067/d4fdbe25-e0e4-53fe-a44d-0ccf394e1e26")
 		(sheetname "/rs422/")
 		(sheetfile "rs422.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(zone_connect 1)
 		(attr exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -12165,12 +11875,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/592aa147-e1a9-5647-837c-82482dbf9333")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12492,12 +12196,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/99ce92db-1127-596d-903c-da3b12b9f1e9")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12740,12 +12438,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/a2c65190-dd1b-4560-ac2a-3b06c3d8448b")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12890,12 +12582,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/d0abe1a3-1eb5-50e2-97b5-3857033e0210")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(zone_connect 1)
 		(attr exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -13213,12 +12899,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/3845f0a5-4ebe-573f-9b21-370a2b8bd2b8")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13410,12 +13090,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/11aade38-574f-58ca-8bba-fb363b211703")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13690,12 +13364,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/537ae3fb-ae41-5e65-a2eb-d42e74ac5421")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13887,12 +13555,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/5645ea1f-0d17-5700-93a5-83c94112f6c6")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14084,12 +13746,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/ca0f66f1-7e20-53b5-b7d6-e2cf8967370d")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14497,12 +14153,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/7b11d352-c293-55f4-8ed8-8bfd8eb2f933")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "2")
-			)
-		)
 		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14924,12 +14574,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/f3946ae1-0b4a-541b-b6f8-13e522f244b6")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15164,14 +14808,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/26a8c23c-d3b3-5fee-b7cc-bf091544e5c3")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "SH" "B1" "B12" "A1" "A12" "A9" "B4" "B9" "A4" "A5" "B5" "A7" "B7"
-					"A6" "B6" "A8" "B8"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15655,12 +15291,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/ac02f5e6-8441-5ac9-afb0-b7a88a39d69e")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15852,12 +15482,6 @@
 		(path "/782e3e8a-87a4-59d0-bf21-10e89bbad067/5057432b-ca7e-5d24-8792-8de6677e1e9b")
 		(sheetname "/rs422/")
 		(sheetfile "rs422.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16035,12 +15659,6 @@
 		(property ki_fp_filters "C_*")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16232,12 +15850,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/fae1dc7b-5d23-565e-8899-10ae5590e0c2")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16429,12 +16041,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/f4bd9e24-fb22-5a08-9c12-3b79524c057f")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16626,12 +16232,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/6d79ecf8-2504-5cb0-9cec-f62c2f9575dd")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16823,12 +16423,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/1eba4a98-3156-52ff-a0c6-a1ec6db764ff")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17071,12 +16665,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/db8e29b3-20a0-517e-afe4-e09c75fa0083")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17268,12 +16856,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/df77e483-f55e-5a24-bba8-bde8f4261c0a")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17465,16 +17047,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/1ceddd9c-8396-5f6f-baee-626b56bf41cd")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "5" "8" "9" "10" "38" "39" "40" "41" "30" "31" "1" "2" "3" "4"
-					"7" "6" "11" "12" "13" "14" "15" "16" "17" "18" "28" "33" "29" "34"
-					"32" "35" "36" "37" "19" "20" "21" "42" "43" "44" "45" "46" "47" "48"
-					"22" "23" "24" "25" "26" "27"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18382,12 +17954,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/4a26fcea-5a9e-5bf0-b009-0ff18ec16782")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18680,12 +18246,6 @@
 		(path "/f631ffe3-bdc1-55cc-959d-5608e9c80a00")
 		(sheetname "/")
 		(sheetfile "lasercard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -18891,16 +18451,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/bb81e28d-3b8f-5a9c-940f-4de7559ffa41")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-			(unit
-				(name "B")
-				(pins "2")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -19077,12 +18627,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/354cecd2-4299-54f2-8251-7f5beb0cdda4")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "2" "6" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19431,12 +18975,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/32b1ea79-72ea-599f-a9cf-09cc541d6964")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1,2")
 		(duplicate_pad_numbers_are_jumpers no)
@@ -19729,12 +19267,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/675a2ca4-632b-5e58-bb84-38fa3698f510")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19926,12 +19458,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/567fd68e-f569-5d5b-a7f0-40be707f29eb")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20123,12 +19649,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/a06fba1e-3f04-5dc9-897b-6d19ab3a8daf")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "2" "6" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20524,12 +20044,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/caf5a613-d6d1-56fe-bf90-29600eecb1cd")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20619,8 +20133,8 @@
 	(footprint "lasercard:ODU_MiniSnap_B14_Posts"
 		(layer "F.Cu")
 		(uuid "dc0fab70-255e-450d-860f-31033b003319")
-		(at 98.675 83.9162)
-		(descr "Mating posts for ODU MINI-SNAP series B 14-pin (optoNCDT 1700 cable). 0.6mm posts, rings D2.65 (4 pins) and D6.52 (10 pins at 36deg). Top view = datasheet view on solder-pin side of the cable connector.")
+		(at 99.24 84.5)
+		(descr "Mating posts for ODU MINI-SNAP series B 14-pin (optoNCDT 1700 cable). 0.6mm posts, rings D2.65 (4 pins) and D6.52 (10 pins at 36deg). Top view = datasheet view on solder-pin side of the cable connector. F.Fab = mating in-line receptacle body D16 mm, L~50 mm (ODU MINI-SNAP B catalog p52, size 2).")
 		(tags "ODU MINI-SNAP 14 optoNCDT posts")
 		(property "Reference" "J7"
 			(at 0 5.9 0)
@@ -20698,12 +20212,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/8da51d0e-3862-5ef4-97f3-1d026a4ace31")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12" "13" "14")
-			)
-		)
 		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -20754,7 +20262,7 @@
 		)
 		(fp_circle
 			(center 0 0)
-			(end 5.25 0)
+			(end 8.5 0)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -20776,7 +20284,7 @@
 		)
 		(fp_circle
 			(center 0 0)
-			(end 4.4 0)
+			(end 8 0)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -21067,12 +20575,6 @@
 		(property ki_fp_filters "C_*")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21217,12 +20719,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/4b6f71be-f16c-5151-b77a-46b2538be381")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1,2")
 		(duplicate_pad_numbers_are_jumpers no)
@@ -21515,12 +21011,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/98069c5f-8e1b-5094-9d39-4f4a1b3c24e0")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21712,12 +21202,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/1089ca89-02b4-577c-874e-9550313b8bae")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "2" "4" "5" "6" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22113,12 +21597,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/9a956f6f-706a-55e7-a590-19044f8d2f36")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22310,12 +21788,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/1856bec0-0ee7-53a4-82d6-fc28de7a5934")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22493,12 +21965,6 @@
 		(property ki_fp_filters "R_*")
 		(sheetname "/rs422/")
 		(sheetfile "rs422.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22690,12 +22156,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/5d1983c6-c8e0-542c-89d6-82b5769d270c")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22970,12 +22430,6 @@
 		(path "/782e3e8a-87a4-59d0-bf21-10e89bbad067/b5ba6821-7ad7-5a0e-b2da-85e31ec9df74")
 		(sheetname "/rs422/")
 		(sheetfile "rs422.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23167,14 +22621,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/5263d529-1cde-5cf8-981d-1350aac32cab")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "15" "5" "6" "7" "8" "16" "4" "1" "2" "3" "9" "10" "11" "12" "13"
-					"14"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23670,12 +23116,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/e4959e61-c016-58b7-9f6c-3e90cb64f382")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23824,12 +23264,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/4ff43abc-5fb2-5ed0-8852-16e92f688e99")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -23939,12 +23373,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/5af58f37-0102-5cad-9b3e-1a6e08d10e64")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -24119,12 +23547,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/73a2d5dc-97a1-4f02-86a1-9e17f66e8b97")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "7" "9" "2" "4" "6" "8" "10")
-			)
-		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25028,12 +24450,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/2d57b690-c50b-5cef-a14a-cfda9b5a8463")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -25143,12 +24559,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/50007f9b-f4ee-587c-ab15-fb1d60e72cd2")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -25258,12 +24668,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/29f0f0ca-fd4f-503f-a6d4-45b1b286eb23")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -25373,12 +24777,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/301b8599-8fd9-56d8-8086-920e08fcfda5")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -25488,12 +24886,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/6027542e-ae5c-5326-a1ff-a9d131daed30")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -25603,12 +24995,6 @@
 		(path "/59ae2f70-5f99-54e1-b16d-efeb74e6b1e1/fc85fcf2-8be1-57f4-aeca-319157597147")
 		(sheetname "/usb/")
 		(sheetfile "usb.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -25718,12 +25104,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/284cda2f-9b1f-5b37-ba4f-e3d188f789ac")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -25833,12 +25213,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/60859d56-c488-57be-99f5-d9f87e1ffb81")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -25948,12 +25322,6 @@
 		(path "/1230af51-b039-5a30-95f7-24262ff82066/e307f853-3878-5d6d-a44d-0208c47a2b61")
 		(sheetname "/mcu/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -26063,12 +25431,6 @@
 		(path "/02730867-38f9-5b4c-a908-2658fae51312/89dd6e0b-bb43-5cab-89fd-3fd3d59b336a")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -26178,12 +25540,6 @@
 		(path "/9cb202ca-3818-563c-a2c0-23d9f12bb8b2/5c0c352e-ec5e-556c-824d-d0338b50bb7a")
 		(sheetname "/laser/")
 		(sheetfile "laser.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
