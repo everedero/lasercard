@@ -1,4 +1,4 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "lasercard") (type "KiCad") (uri "${KIPRJMOD}/adapter.pretty") (options "") (descr "Project footprints"))
+	(lib (name "lasercard") (type "KiCad") (uri "${KIPRJMOD}/../kicad/lasercard.pretty") (options "") (descr "Project footprints"))
 )
